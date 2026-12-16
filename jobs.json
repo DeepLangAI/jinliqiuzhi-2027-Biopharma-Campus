@@ -1,0 +1,4824 @@
+{
+  "updated": "2026-12-16",
+  "from": "2026-11-17",
+  "jobs": [
+    {
+      "id": 1209522,
+      "title": "27校招-研发体系专员",
+      "company": "特宝生物",
+      "brand": "特宝生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://amoytop.zhiye.com/campus/detail?jobAdId=01d96f27-ff34-4d2a-a085-53d690d2577f",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药品生产",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物制药",
+        "药学"
+      ],
+      "graduation_requirement": "27校招-研发体系专员",
+      "major_requirement": "硕士及以上学历，生物制药、药学等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GMP法规",
+        "研发质量体系构建",
+        "药品生产异常处理",
+        "供应商审计",
+        "药品放行审核",
+        "英语六级或同等水平",
+        "英文技术文档"
+      ],
+      "posted_at": "2026-12-15T08:35:26",
+      "first_seen_at": "2026-12-15T19:41:18.145124",
+      "last_seen_at": "2026-12-15T19:44:46.388919"
+    },
+    {
+      "id": 1209523,
+      "title": "27校招-药品注册专员",
+      "company": "特宝生物",
+      "brand": "特宝生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://amoytop.zhiye.com/campus/detail?jobAdId=831ef94f-65d3-439d-aadf-09f508d5eb81",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药品注册",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "药学类",
+        "药学"
+      ],
+      "graduation_requirement": "27校招-药品注册专员",
+      "major_requirement": "硕士及以上学历，医学、药学、生物学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 13000,
+      "skills": [
+        "CET6或同等级别能力",
+        "全球药品注册的法律法规",
+        "风险评估与管理能力",
+        "报告撰写能力"
+      ],
+      "posted_at": "2026-12-15T08:34:47",
+      "first_seen_at": "2026-12-15T19:41:18.145124",
+      "last_seen_at": "2026-12-15T19:44:26.602261"
+    },
+    {
+      "id": 1209524,
+      "title": "27校招-药学研究工程师",
+      "company": "特宝生物",
+      "brand": "特宝生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://amoytop.zhiye.com/campus/detail?jobAdId=3c2f70f0-36b5-470c-8446-8f6d9a233d44",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术",
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "27校招-药学研究工程师",
+      "major_requirement": "博士学历，药学、药物分析、生物、生物化学、生物技术等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 30000,
+      "skills": [
+        "药学实验技能",
+        "药品研发的全流程",
+        "分析复杂技术问题",
+        "报告撰写能力",
+        "市场敏感度",
+        "商业意识"
+      ],
+      "posted_at": "2026-12-15T08:19:23",
+      "first_seen_at": "2026-12-15T19:41:18.145124",
+      "last_seen_at": "2026-12-15T19:44:45.930715"
+    },
+    {
+      "id": 1209527,
+      "title": "27校招-技术开发工程师",
+      "company": "特宝生物",
+      "brand": "特宝生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://amoytop.zhiye.com/campus/detail?jobAdId=3a3909f4-74c1-423e-8fae-0cff10e949e1",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "生物技术",
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "27校招-技术开发工程师",
+      "major_requirement": "博士学历，药学、药物分析、化学、生物化学、生物技术等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 30000,
+      "skills": [
+        "药品技术转移的流程和要求",
+        "技术平台的构建、维护和管理",
+        "国内外药品法规、标准、指南等",
+        "最新法规动态"
+      ],
+      "posted_at": "2026-12-15T07:53:35",
+      "first_seen_at": "2026-12-15T19:41:18.145124",
+      "last_seen_at": "2026-12-15T19:43:36.849773"
+    },
+    {
+      "id": 1209528,
+      "title": "27校招-技术开发专员",
+      "company": "特宝生物",
+      "brand": "特宝生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://amoytop.zhiye.com/campus/detail?jobAdId=daea8d82-8aff-4dd9-a2ae-5e6b06f06811",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "生物技术",
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "27校招-技术开发专员",
+      "major_requirement": "药学、药物分析、化学、生物化学、生物技术等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 13000,
+      "skills": [
+        "药品技术转移的流程和要求",
+        "技术平台的构建、维护和管理",
+        "国内外药品法规、标准、指南等",
+        "最新法规动态"
+      ],
+      "posted_at": "2026-12-15T07:46:56",
+      "first_seen_at": "2026-12-15T19:41:18.145124",
+      "last_seen_at": "2026-12-15T19:43:38.101056"
+    },
+    {
+      "id": 1209417,
+      "title": "药物警戒专员",
+      "company": "国药集团北京华邈药业有限公司",
+      "brand": "国药集团北京华邈药业",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231531666013685014",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化工与制药类",
+        "食品科学与工程类",
+        "基础医学类",
+        "中药学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生学历，中药学类、化工与制药类、生物学类、基础医学类、食品科学与工程类相关专业，沟通协调能力较强",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "沟通协调能力",
+        "中医药、药物警戒行业信息、医药行业发展动态、政策方向",
+        "计算机",
+        "word、excel、ppt的编辑能力"
+      ],
+      "posted_at": "2026-12-15T06:19:56",
+      "first_seen_at": "2026-12-15T19:31:15.092123",
+      "last_seen_at": "2026-12-15T19:38:45.058012"
+    },
+    {
+      "id": 1209089,
+      "title": "药物警戒专员",
+      "company": "国药集团北京华邈药业有限公司",
+      "brand": "国药集团北京华邈药业",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231531666013685014",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药品注册",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化工与制药类",
+        "食品科学与工程类",
+        "基础医学类",
+        "中药学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生学历，中药学类、化工与制药类、生物学类、基础医学类、食品科学与工程类相关专业，沟通协调能力较强；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "沟通协调能力",
+        "中医药、药物警戒行业信息、医药行业发展动态、政策方向",
+        "计算机",
+        "word、excel、ppt的编辑能力"
+      ],
+      "posted_at": "2026-12-15T06:19:56",
+      "first_seen_at": "2026-12-15T19:23:20.993314",
+      "last_seen_at": "2026-12-15T19:24:52.466905"
+    },
+    {
+      "id": 1210256,
+      "title": "2027届-精英计划-研发-微生物发酵培养方向-生物制药开发及生产业务部",
+      "company": "药明生物",
+      "brand": "药明生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JX6OV1s2QDU1XPLgO38WEBi.jpg",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/wuxibiologics/99961#/job/0843e439-ae91-4351-b68d-c278dbabaee0",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术",
+        "生物工程",
+        "合成生物学"
+      ],
+      "graduation_requirement": "2027届-精英计划-研发-微生物发酵培养方向-生物制药开发及生产业务部\n本岗位面向2027届优秀博士毕业生，聚焦重组蛋白、抗体片段、酶及其他生物分子在大肠杆菌、毕赤酵母等微生物表达系统中的发酵工艺研究与开发。\n发酵工程、生物工程、生物技术、生物过程工程、代谢工程、合成生物学、化学工程或相关专业博士学历，面向2027届应届毕业生。",
+      "major_requirement": "发酵工程、生物工程、生物技术、生物过程工程、代谢工程、合成生物学、化学工程或相关专业博士学历，面向2027届应届毕业生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "微生物学、发酵工程、生物反应工程或代谢工程理论基础",
+        "大肠杆菌、毕赤酵母或其他工业微生物",
+        "生物反应器培养研究经验",
+        "实验设计",
+        "发酵操作",
+        "数据处理",
+        "科学问题分析",
+        "微生物生长动力学、底物利用和代谢产物形成规律",
+        "常见发酵参数",
+        "过程分析",
+        "混合、传质、供氧和工艺放大的基本原理",
+        "kLa、OTR/OUR、P/V、混合时间和热移除等基本放大原则",
+        "中英文文献阅读、技术写作和学术表达能力"
+      ],
+      "posted_at": "2026-12-15T06:17:29",
+      "first_seen_at": "2026-12-15T20:52:22.508033",
+      "last_seen_at": "2026-12-15T20:54:22.014685"
+    },
+    {
+      "id": 1209372,
+      "title": "病理诊断负责人（上海）(J11043)",
+      "company": "上海益诺思生物技术股份有限公司",
+      "brand": "上海益诺思生物技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LlrrH4l0UwOlm4T53d8Xfg.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231530524693234967",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "动物医学",
+        "基础医学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "基础医学、基础兽医学、病理学、动物医学等相关专业，硕士及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "诊断病理学",
+        "实验动物病理学",
+        "实验室研究的技术和方法学",
+        "毒理试验的基本原则",
+        "GLP理念以及相关的指导原则的培训经历",
+        "动物解剖学及病理检查技能",
+        "制片过程",
+        "办公软件",
+        "英语",
+        "CTE-6"
+      ],
+      "posted_at": "2026-12-15T06:08:45",
+      "first_seen_at": "2026-12-15T19:25:50.817746",
+      "last_seen_at": "2026-12-15T19:27:37.657968"
+    },
+    {
+      "id": 1209090,
+      "title": "病理诊断负责人（上海）(J11043)",
+      "company": "上海益诺思生物技术股份有限公司",
+      "brand": "上海益诺思生物技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LlrrH4l0UwOlm4T53d8Xfg.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231530524693234967",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "动物医学",
+        "基础医学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "基础医学、基础兽医学、病理学、动物医学等相关专业，硕士及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "诊断病理学",
+        "实验动物病理学",
+        "实验室研究的技术和方法学",
+        "毒理试验的基本原则",
+        "GLP理念以及相关的指导原则",
+        "动物解剖学及病理检查技能",
+        "制片过程",
+        "办公软件",
+        "英语(CTE-6)"
+      ],
+      "posted_at": "2026-12-15T06:08:45",
+      "first_seen_at": "2026-12-15T19:23:20.993314",
+      "last_seen_at": "2026-12-15T19:24:40.192860"
+    },
+    {
+      "id": 1209374,
+      "title": "毒理专题负责人（上海）(J11039)",
+      "company": "上海益诺思生物技术股份有限公司",
+      "brand": "上海益诺思生物技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LlrrH4l0UwOlm4T53d8Xfg.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231515860718585115",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "临床医学",
+        "预防医学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士及以上学历，药理学、毒理学、临床医学、预防医学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GLP管理规范",
+        "英语阅读和写作能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-15T03:37:18",
+      "first_seen_at": "2026-12-15T19:25:50.817746",
+      "last_seen_at": "2026-12-15T19:27:32.925594"
+    },
+    {
+      "id": 1209092,
+      "title": "毒理专题负责人（上海）(J11039)",
+      "company": "上海益诺思生物技术股份有限公司",
+      "brand": "上海益诺思生物技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LlrrH4l0UwOlm4T53d8Xfg.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231515860718585115",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "临床医学",
+        "预防医学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，药理学、毒理学、临床医学、预防医学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GLP管理规范",
+        "英语阅读和写作能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-15T03:37:18",
+      "first_seen_at": "2026-12-15T19:23:20.993314",
+      "last_seen_at": "2026-12-15T19:24:16.313254"
+    },
+    {
+      "id": 1209373,
+      "title": "QA检查员（南通）",
+      "company": "上海益诺思生物技术股份有限公司",
+      "brand": "上海益诺思生物技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LlrrH4l0UwOlm4T53d8Xfg.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231530242836006177",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GLP/GCP管理相关规定",
+        "本岗位的SOPs",
+        "生物分析相关SOPs要求"
+      ],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T19:25:50.817746",
+      "last_seen_at": "2026-12-15T19:27:53.727218"
+    },
+    {
+      "id": 1208445,
+      "title": "2027届-病理研究员（病理技术管培生）(J25613)",
+      "company": "药明康德",
+      "brand": "药明康德",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://wuxiapptec.zhiye.com/social/detail?jobAdId=cbd0b197-c5ff-466e-9126-502353ea9668",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学"
+      ],
+      "graduation_requirement": "2027届-病理研究员（病理技术管培生）(J25613)\n面向硕士毕业生招生并纳入管培生培养体系，提供导师制（技术导师 + 病理医师双导师）、轮岗培训与技术/管理双通道发展。\n优先考虑能在校期间或 2027 Q1提前实习并有转正意向者。",
+      "major_requirement": "硕士及以上学历，病理学与病理生理学、组织胚胎学、兽医病理学、肿瘤学、免疫学、细胞生物学、分子生物学、临床检验或相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "组织固定、取材、脱水浸蜡、包埋、切片（石蜡/冰冻）、HE 常规染色、特殊染色及免疫组化（IHC）等病理技术的原理",
+        "样品前处理与制片操作",
+        "切片机、全自动染色机、封片机、大体剖检台等常规设备",
+        "常规设备日常校验与维护",
+        "方法开发与优化（特殊染色方案、IHC 抗体体系优化、图像分析流程建立等）",
+        "实验室规范意识（GLP/GCP/GDP）",
+        "数据处理与基础统计分析（如病变发生率、图像定量分析）",
+        "实验报告撰写",
+        "技术总结、SOP 或方法学文件撰写",
+        "病理实验室方法开发与验证基础流程",
+        "实验问题解决能力",
+        "英文技术资料阅读与撰写",
+        "Excel、GraphPad 或其他常用数据分析工具"
+      ],
+      "posted_at": "2026-12-14T02:15:11",
+      "first_seen_at": "2026-12-14T22:34:20.510708",
+      "last_seen_at": "2026-12-15T22:30:48.383560"
+    },
+    {
+      "id": 1203776,
+      "title": "药代研究员(J10821)",
+      "company": "苑东生物",
+      "brand": "苑东生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://eastonpharma.zhiye.com/campus/detail?jobAdId=8fc96089-0098-4f56-829a-3d050e0829b7",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药代动力学、分析化学、药物分析或药学相关专业硕士及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 27000,
+      "skills": [
+        "药物临床前PK/ADME研究流程",
+        "体外ADME实验(如微粒体，重组酶等)",
+        "细胞培养",
+        "细胞水平的代谢研究(如Caco-2细胞，肝细胞等)",
+        "Excel或相关软件计算ADME及PK参数",
+        "NMPA/FDA有关小分子药物的临床前药代动力学研究指导原则",
+        "Winnonlin软件计算PK参数",
+        "结构解析",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-11T07:52:37",
+      "first_seen_at": "2026-12-11T17:12:57.366741",
+      "last_seen_at": "2026-12-15T20:59:51.794424"
+    },
+    {
+      "id": 1203429,
+      "title": "苏州2027应届生-有机合成/药物合成(J10234)",
+      "company": "维亚生物",
+      "brand": "维亚生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wVB1F1s3Xa01T1b7F2boXKQ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://viva.zhiye.com/campus/detail?jobAdId=76752dcf-8e12-4446-b613-fcd1382f63c9",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "应用化学",
+        "材料化学",
+        "高分子材料与工程",
+        "化学工程与工艺",
+        "制药工程",
+        "精细化工",
+        "药学",
+        "药物制剂",
+        "药物化学"
+      ],
+      "graduation_requirement": "苏州2027应届生-有机合成/药物合成(J10234)\n有机化学、应用化学、化学、材料化学、制药工程、药学、药物化学、药物制剂、化学工程与工艺（精细化工类）、高分子等化学相关专业，应届本科生或具有同等理论及实验水平的其他学历；\n有机化学、药物化学、药物合成、制药工程、应用化学、化学、材料学、化学工程等相关专业，硕士应届生；",
+      "major_requirement": "有机化学、应用化学、化学、材料化学、制药工程、药学、药物化学、药物制剂、化学工程与工艺（精细化工类）、高分子等化学相关专业，应届本科生或具有同等理论及实验水平的其他学历；\n有机化学、药物化学、药物合成、制药工程、应用化学、化学、材料学、化学工程等相关专业，硕士应届生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "有机合成的各种基本操作",
+        "LCMS，HPLC，NMR等的分析检测",
+        "产物分离技术",
+        "波谱解析和分离提纯技术",
+        "文献检索",
+        "阅读英文技术资料",
+        "查阅英文参考文献",
+        "有机合成操作"
+      ],
+      "posted_at": "2026-12-11T02:39:49",
+      "first_seen_at": "2026-12-11T07:25:02.182922",
+      "last_seen_at": "2026-12-15T22:16:28.271084"
+    },
+    {
+      "id": 1205606,
+      "title": "药理药效科学家（博士）(J17200)",
+      "company": "翰森制药",
+      "brand": "翰森制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=79fb83fb-d3fc-4a37-a9f9-df55616e41af",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "肿瘤、免疫、神经、代谢等相关疾病动物模型建立",
+        "国内外新药注册法规",
+        "实验动物模型研究指导原则",
+        "SPF动物相关法律法规",
+        "各种实验动物的抓拿技巧和麻醉技术",
+        "各种给药方式，如灌胃，皮下，腹腔，尾静脉注射",
+        "肿瘤细胞的培养、传代、复苏和冻存等基本操作",
+        "实验数据的收集和分析能力",
+        "统计分析原理和相关的软件应用",
+        "实验报告的撰写",
+        "查阅国内外研究文献",
+        "跟踪国内外先进技术",
+        "PPT",
+        "Word",
+        "Excel",
+        "GraphPad Prism/SPSS"
+      ],
+      "posted_at": "2026-12-10T06:07:27",
+      "first_seen_at": "2026-12-11T22:09:56.394031",
+      "last_seen_at": "2026-12-15T21:30:20.669773"
+    },
+    {
+      "id": 1205607,
+      "title": "药理药效科学家（硕士）(J17198)",
+      "company": "翰森制药",
+      "brand": "翰森制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=569c00bc-3030-48b6-a2da-bff4a473c362",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术",
+        "实验动物学",
+        "兽医公共卫生",
+        "医学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "实验动物、药理、兽医、生物技术等相关背景硕士及以上，985/211优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "实验动物的抓拿技巧和麻醉技术",
+        "各种给药方式",
+        "肿瘤细胞的培养、传代、复苏和冻存等基本操作",
+        "实验数据的收集和分析能力",
+        "统计分析原理和相关的软件应用",
+        "实验报告的撰写",
+        "查阅国内外研究文献",
+        "跟踪国内外先进技术",
+        "PPT",
+        "Word",
+        "Excel",
+        "GraphPad Prism",
+        "SPSS"
+      ],
+      "posted_at": "2026-12-10T05:54:09",
+      "first_seen_at": "2026-12-11T22:09:56.394031",
+      "last_seen_at": "2026-12-15T21:30:20.669773"
+    },
+    {
+      "id": 1200651,
+      "title": "2027北京市重点实验室科研岗（编内）",
+      "company": "首都医科大学附属北京安定医院",
+      "brand": "首都医科大学附属北京安定医院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_tags": [],
+      "url": "https://bjad.zhiye.com/social/detail?jobAdId=ce9a2458-b1c7-4329-860d-597db6cf12cd",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "2027北京市重点实验室科研岗（编内）\n38周岁及以下应届毕业生",
+      "major_requirement": "生物学（0710）专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分子生物学实验",
+        "基因编辑",
+        "工程菌构建",
+        "微生物发酵"
+      ],
+      "posted_at": "2026-12-09T05:47:41",
+      "first_seen_at": "2026-12-09T20:52:41.377991",
+      "last_seen_at": "2026-12-15T20:21:14.578200"
+    },
+    {
+      "id": 1197588,
+      "title": "理化分析工程师（硕士）(J17178)",
+      "company": "翰森制药",
+      "brand": "翰森制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=2467b477-b62c-4578-9c4b-282418849442",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学类",
+        "药学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历背景：硕士学历，药学、生物相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语读写",
+        "口语"
+      ],
+      "posted_at": "2026-12-08T09:01:56",
+      "first_seen_at": "2026-12-08T20:07:50.971711",
+      "last_seen_at": "2026-12-15T21:30:20.669773"
+    },
+    {
+      "id": 1200220,
+      "title": "In vivo神经药理研究员（2027届）",
+      "company": "睿智医药",
+      "brand": "睿智医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hEMuI2CXfJl1VkkcR3P5YPP.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://chempartner.zhiye.com/campus/detail?jobAdId=14e1102c-63f6-4914-9b76-a78393954d73",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "动物医学",
+        "医学",
+        "生物医学"
+      ],
+      "graduation_requirement": "In vivo神经药理研究员（2027届）\n欢迎优秀硕士应届生投递",
+      "major_requirement": "神经生物学、药理学、生理学、生物医学、动物医学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "神经药理学、神经生物学基础",
+        "啮齿类动物基本操作",
+        "动物给药、取材流程",
+        "中英文文献查阅",
+        "实验数据分析、梳理",
+        "基础科研思维",
+        "专业英文阅读能力"
+      ],
+      "posted_at": "2026-12-08T07:01:39",
+      "first_seen_at": "2026-12-09T20:26:44.752324",
+      "last_seen_at": "2026-12-15T19:22:32.956110"
+    },
+    {
+      "id": 1200221,
+      "title": "动物药理毒理实验员（2027届）",
+      "company": "睿智医药",
+      "brand": "睿智医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hEMuI2CXfJl1VkkcR3P5YPP.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://chempartner.zhiye.com/campus/detail?jobAdId=ec4dbcac-ead4-408c-b1d1-cca48301c0c1",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物工程",
+        "动物科学",
+        "动物医学类",
+        "兽医公共卫生",
+        "生物医药数据科学"
+      ],
+      "graduation_requirement": "动物药理毒理实验员（2027届）",
+      "major_requirement": "本科及以上；生物医药、兽医、动物科学、生物工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "药物代谢、药效学、毒理学相关理论基础",
+        "大小鼠多种给药方式（静脉注射、口服、皮下注射、腹腔注射、输注给药等）",
+        "动物实验样本采集",
+        "血液、血清、组织、粪便、尿液等样本规范取材与处理",
+        "动物相关外科手术操作（颈静脉插管、胆管插管、肝门静脉插管、股动静脉插管等）",
+        "独立查阅专业英文文献",
+        "撰写中英文实验报告"
+      ],
+      "posted_at": "2026-12-08T06:46:51",
+      "first_seen_at": "2026-12-09T20:26:44.752324",
+      "last_seen_at": "2026-12-15T19:22:32.956110"
+    },
+    {
+      "id": 1197048,
+      "title": "2027届-博士-核磁分析员-大分子药物-宁波",
+      "company": "康龙化成（宁波）科技发展有限公司",
+      "brand": "康龙化成科技发展",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/070bcbea-5882-499c-b11d-d995f9fd714d",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "2027届-博士-核磁分析员-大分子药物-宁波\n应往届不限",
+      "major_requirement": "硕士及以上学历，化学、药学、生物化学、结构生物学、生物物理、药物分析等相关专业，博士优先，应往届不限；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "蛋白从制备到结构的上游到下游的各个环节的技术",
+        "核磁理论功底与谱图解析能力",
+        "蛋白/多肽等大分子及小分子代谢物的三维结构解析",
+        "常规及高级NMR实验技术（如1D/2D NMR、HSQC、HMBC、NOESY、DOSY、STD、WaterLOGSY、CPMG/Relaxation-filter等）",
+        "蛋白NMR样品制备与条件优化",
+        "英文口语和书面表达能力",
+        "主流核磁仪器（如Bruker）的日常维护、校准及常见故障排查"
+      ],
+      "posted_at": "2026-12-07T03:37:33",
+      "first_seen_at": "2026-12-08T19:30:03.202904",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1193971,
+      "title": "大分子CADD科学家-应届博士(J17137)",
+      "company": "翰森制药",
+      "brand": "翰森制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=1096be39-915b-4d8d-ae0a-33f8c4612f15",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物信息学"
+      ],
+      "graduation_requirement": "应届博士学历",
+      "major_requirement": "应届博士学历，计算生物学、生物信息学、抗体工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常见的免疫、肿瘤等领域靶点类型及相关信号通路",
+        "大分子药物研发流程",
+        "抗体设计优化",
+        "亲和力成熟",
+        "抗体人源化",
+        "成药性评估",
+        "基于结构的药物设计方法",
+        "同源模建",
+        "蛋白对接",
+        "相互作用分析",
+        "分子动力学",
+        "结合自由能计算",
+        "主流药物设计及分子模拟软件",
+        "MOE",
+        "Schrodinger",
+        "Rosetta",
+        "Pymol",
+        "Amber",
+        "Gromacs",
+        "Linux操作系统",
+        "中英文沟通表达能力"
+      ],
+      "posted_at": "2026-12-05T05:46:42",
+      "first_seen_at": "2026-12-05T20:49:10.585818",
+      "last_seen_at": "2026-12-15T21:30:20.669773"
+    },
+    {
+      "id": 1194074,
+      "title": "LC-MS 管培生(J25586)",
+      "company": "药明康德",
+      "brand": "药明康德",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://wuxiapptec.zhiye.com/social/detail?jobAdId=9c59ddad-67bc-44c1-abf9-f4122f4ee214",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，分析化学、药物分析、药学、化学、生物化学、临床检验、生命科学或相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "LC-MS/MS 基本原理",
+        "方法开发与方法验证的基础流程",
+        "实验室规范意识（GLP/GCP/GDP）",
+        "数据完整性意识",
+        "数据处理与统计分析",
+        "阅读与撰写英文技术资料、指南及文献"
+      ],
+      "posted_at": "2026-12-05T05:27:22",
+      "first_seen_at": "2026-12-06T20:05:01.329837",
+      "last_seen_at": "2026-12-15T22:30:48.383560"
+    },
+    {
+      "id": 1193208,
+      "title": "27合成博-CQ",
+      "company": "康龙化成（重庆）新药技术有限公司",
+      "brand": "康龙化成新药技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/dc1a4712-62cc-4ab3-a1fb-54c9b2a256b3",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药物化学"
+      ],
+      "graduation_requirement": "27合成博-CQ",
+      "major_requirement": "有机化学或药物化学相关专业博士学历，研究方向为有机合成，药物化学合成，糖化学、核苷，糖脂类合成等；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "有机合成",
+        "药物化学合成",
+        "糖化学、核苷，糖脂类合成",
+        "合成线路设计能力",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-04T02:20:27",
+      "first_seen_at": "2026-12-04T20:58:45.166020",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1189085,
+      "title": "2027届-本科-制剂分析研究员-宁波安评",
+      "company": "康龙化成（宁波）药物开发有限公司",
+      "brand": "康龙化成药物开发",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/655822f1-ec21-4b5f-ad6a-f6594e50c9a8",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "2027届-本科-制剂分析研究员-宁波安评",
+      "major_requirement": "本科及以上学历，药物分析、分析化学、药学、化学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文读写能力"
+      ],
+      "posted_at": "2026-12-03T02:51:19",
+      "first_seen_at": "2026-12-03T18:04:33.652295",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1189087,
+      "title": "2027届-本科-实验室支持-宁波安评",
+      "company": "康龙化成（宁波）药物开发有限公司",
+      "brand": "康龙化成药物开发",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/731c506c-c618-4efc-aeed-3858db78201f",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届-本科-实验室支持-宁波安评",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "良好实验室管理规范",
+        "UNIFI",
+        "WinNonlin",
+        "Analyst",
+        "Watson"
+      ],
+      "posted_at": "2026-12-03T02:49:29",
+      "first_seen_at": "2026-12-03T18:04:33.652295",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1189099,
+      "title": "2027届-本科-报告撰写员-宁波安评",
+      "company": "康龙化成（宁波）药物开发有限公司",
+      "brand": "康龙化成药物开发",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/6a97a494-2bc4-4272-b7b9-0b03896f12fb",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届-本科-报告撰写员-宁波安评",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "HPLC、UPLC、LC-MS/MS、ELISA、MSD等仪器",
+        "化合物的方法开发、方法验证以及生物和制剂样品分析的流程及要求",
+        "小分子和大分子生物分析指南（FDA 2020、ICH M10等）法规和指导原则及SOP"
+      ],
+      "posted_at": "2026-12-03T02:47:55",
+      "first_seen_at": "2026-12-03T18:04:33.652295",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1192782,
+      "title": "2027届-助理研究员-分析部(J10542)",
+      "company": "科济药业",
+      "brand": "科济药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://carsgen.zhiye.com/zpdetail/271003730",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "药学类",
+        "药学"
+      ],
+      "graduation_requirement": "2027届-助理研究员-分析部(J10542)",
+      "major_requirement": "药学、生物学、医学等相关专业，本科以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "HPLC、ELISA、qPCR、FACS和生物活性等分析检测方法",
+        "HPLC、多功能凝胶成像仪、核酸蛋白微量测定仪、酶标仪、PCR仪、荧光定量PCR仪、流式细胞仪等相关仪器设备的使用"
+      ],
+      "posted_at": "2026-12-02T16:00:00",
+      "first_seen_at": "2026-12-04T20:27:50.424392",
+      "last_seen_at": "2026-12-15T20:04:08.584281"
+    },
+    {
+      "id": 1188094,
+      "title": "生命健康",
+      "company": "中国计量科学研究院",
+      "brand": "中国计量科学研究院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229774282635350589",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物信息工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "公共事业",
+        "政府/事业单位"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "组学大数据分析、数字化标物等",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "组学大数据分析"
+      ],
+      "posted_at": "2026-12-02T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1189380,
+      "title": "【校招】项目探索科学家 - 2027-2(J17113)",
+      "company": "翰森制药",
+      "brand": "翰森制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=325b1a65-4a4a-444f-be51-8393ff3ad7dc",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学"
+      ],
+      "graduation_requirement": "【校招】项目探索科学家 - 2027-2(J17113)",
+      "major_requirement": "生物学、药学或相关专业博士研究生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "肿瘤、自免、代谢等生物学",
+        "药物研发流程",
+        "常见的体外评价方法学，如细胞增殖/凋亡、受体结合/阻断、细胞因子释放Assay"
+      ],
+      "posted_at": "2026-12-02T13:31:43",
+      "first_seen_at": "2026-12-03T18:13:19.735495",
+      "last_seen_at": "2026-12-15T21:30:20.669773"
+    },
+    {
+      "id": 1198436,
+      "title": "合成工艺开发岗（济南研发中心）(J11205)",
+      "company": "齐鲁晟华制药有限公司",
+      "brand": "齐鲁晟华制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2yrwzTboSuX1dnzjMpWmJK.ico",
+      "company_tags": [],
+      "url": "https://qilu-pharma.zhiye.com/social/detail?jobAdId=96dfe33c-826f-444b-a35d-2c4ddc201cc8",
+      "status": "open",
+      "cities": [
+        "济南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "合成生物学",
+        "药物化学"
+      ],
+      "graduation_requirement": "学历专业：硕士及以上学历，有机化学、药物化学及合成类等相关专业应届毕业生。",
+      "major_requirement": "有机化学、药物化学及合成类等相关专业应届毕业生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "药物合成基本原理",
+        "常见药物反应及基础合成操作",
+        "实验动手能力",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-02T03:31:37",
+      "first_seen_at": "2026-12-08T20:53:43.951231",
+      "last_seen_at": "2026-12-15T22:04:36.180165"
+    },
+    {
+      "id": 1186292,
+      "title": "营养科学基础研究中心博士后",
+      "company": "中粮营养健康研究院有限公司",
+      "brand": "中粮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/47rvU3rVoBV3DzhMr2iq1uU.webp",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229645378369093660",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "基础医学",
+        "预防医学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "已获（或即将获得）基础医学、微生物学、食品科学、营养学、预防医学等相关专业博士学位",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "体外肠道发酵模型",
+        "肠道菌群分析技术",
+        "菌群-宿主互作评价",
+        "独立开展科研和撰写论文",
+        "申报基金",
+        "以第一作者发表 SCI 论文 1 篇以上"
+      ],
+      "posted_at": "2026-12-01T16:00:00",
+      "first_seen_at": "2026-12-03T16:42:16.351321",
+      "last_seen_at": "2026-12-15T19:31:52.677990"
+    },
+    {
+      "id": 1185706,
+      "title": "营养科学基础研究中心博士后",
+      "company": "中粮营养健康研究院有限公司",
+      "brand": "中粮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/47rvU3rVoBV3DzhMr2iq1uU.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229645378369093660",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "基础医学",
+        "预防医学",
+        "食品卫生与营养学"
+      ],
+      "graduation_requirement": "已获（或即将获得）基础医学、微生物学、食品科学、营养学、预防医学等相关专业博士学位，年龄一般不超过 35 周岁，特别优秀可放宽至38岁；",
+      "major_requirement": "基础医学、微生物学、食品科学、营养学、预防医学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "体外肠道发酵模型",
+        "肠道菌群分析技术",
+        "菌群-宿主互作评价",
+        "独立开展科研",
+        "撰写论文",
+        "申报基金"
+      ],
+      "posted_at": "2026-12-01T16:00:00",
+      "first_seen_at": "2026-12-03T16:29:29.733003",
+      "last_seen_at": "2026-12-15T19:20:55.744353"
+    },
+    {
+      "id": 1184511,
+      "title": "营养科学基础研究中心博士后",
+      "company": "中粮营养健康研究院有限公司",
+      "brand": "中粮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/47rvU3rVoBV3DzhMr2iq1uU.webp",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229645378369093660",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "基础医学",
+        "预防医学",
+        "食品卫生与营养学"
+      ],
+      "graduation_requirement": "已获（或即将获得）基础医学、微生物学、食品科学、营养学、预防医学等相关专业博士学位",
+      "major_requirement": "已获（或即将获得）基础医学、微生物学、食品科学、营养学、预防医学等相关专业博士学位",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "独立开展科研",
+        "撰写论文",
+        "申报基金",
+        "体外肠道发酵模型",
+        "肠道菌群分析技术",
+        "菌群-宿主互作评价"
+      ],
+      "posted_at": "2026-12-01T16:00:00",
+      "first_seen_at": "2026-12-03T16:10:21.984254",
+      "last_seen_at": "2026-12-15T19:10:01.929037"
+    },
+    {
+      "id": 1193257,
+      "title": "生物医学工程学院 科研人员",
+      "company": "南京北斗人力资源管理有限公司",
+      "brand": "南京北斗人力资源管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fpJMQ2CN7gsgLFVA2MLG8c.ico",
+      "company_tags": [],
+      "url": "https://rczp.nju.edu.cn/glgwjqt/sybzry/bwry/20261201/i433002.html",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "本岗位仅面向2026年应届毕业生。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-30T16:58:14",
+      "first_seen_at": "2026-12-04T21:07:48.874994",
+      "last_seen_at": "2026-12-15T20:42:39.222035"
+    },
+    {
+      "id": 1192786,
+      "title": "2027届-助理研究员Ⅱ-工艺Ⅱ部(J10537)",
+      "company": "科济药业",
+      "brand": "科济药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://carsgen.zhiye.com/zpdetail/271003202",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "master",
+      "years_min": 2,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "2027届-助理研究员Ⅱ-工艺Ⅱ部(J10537)",
+      "major_requirement": "生物化学与分子生物学、免疫学、细胞生物学等相关专业，硕士及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "具有2年以上细胞培养经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "细胞培养经验",
+        "英文读写能力",
+        "查阅专业英文文献",
+        "撰写中英文专业资料"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-04T20:27:50.424392",
+      "last_seen_at": "2026-12-15T20:04:08.584281"
+    },
+    {
+      "id": 1192784,
+      "title": "2027届-QC助理工程师-质量控制部(J10538)",
+      "company": "科济药业",
+      "brand": "科济药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://carsgen.zhiye.com/zpdetail/271003206",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "2027届-QC助理工程师-质量控制部(J10538)",
+      "major_requirement": "药物分析、药学、生物学、微生物学或相关专业，大专及以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "细胞培养技术",
+        "生物学活性、FACS、ELISA、qPCR等检测技术",
+        "英文听说读写能力"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-04T20:27:50.424392",
+      "last_seen_at": "2026-12-15T20:04:08.584281"
+    },
+    {
+      "id": 1183427,
+      "title": "中药（助理）研究员(J21447)",
+      "company": "上海则正医药科技股份有限公司",
+      "brand": "上海则正医药科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=b406fd6d-5d41-4c38-b934-52323d3f5f97",
+      "status": "open",
+      "cities": [
+        "济南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "制剂研发",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "药物制剂",
+        "中药学",
+        "中药制药"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，中药学、中药制药、药剂学、制药工程、药物制剂等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "中药制剂基本理论",
+        "常见中药剂型的处方组成与制备工艺",
+        "制剂基础实验操作技能"
+      ],
+      "posted_at": "2026-11-30T14:02:47",
+      "first_seen_at": "2026-11-30T22:08:30.558786",
+      "last_seen_at": "2026-12-15T20:58:20.533539"
+    },
+    {
+      "id": 1183252,
+      "title": "2027届-研发-小分子研发分析特殊测试方向-XDC",
+      "company": "药明合联",
+      "brand": "药明合联",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JX6OV1s2QDU1XPLgO38WEBi.jpg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/wuxixdc/164236#/job/8576c775-36b7-4690-a91a-8d0ad09d7e49",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "制药工程",
+        "药学",
+        "药物分析",
+        "药物化学"
+      ],
+      "graduation_requirement": "2027届-研发-小分子研发分析特殊测试方向-XDC",
+      "major_requirement": "专业方向： 分析化学、药物分析、药学、化学、制药工程及相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分析化学",
+        "仪器分析",
+        "有机化学",
+        "药物分析",
+        "质谱分析",
+        "波谱分析",
+        "元素分析",
+        "热分析",
+        "药物质量研究",
+        "Specificity、Accuracy、Precision、Linearity、Range、LOD、LOQ、System Suitability等基本概念",
+        "标准曲线、内标法、基体效应、回收率、精密度及检测/定量限等基本概念",
+        "阅读英文技术文献",
+        "基本的英文技术写作能力"
+      ],
+      "posted_at": "2026-11-30T09:00:25",
+      "first_seen_at": "2026-11-30T21:43:35.647045",
+      "last_seen_at": "2026-12-15T20:56:48.077694"
+    },
+    {
+      "id": 1183251,
+      "title": "2027届-研发-小分子研发分析制备纯化方向-XDC",
+      "company": "药明合联",
+      "brand": "药明合联",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JX6OV1s2QDU1XPLgO38WEBi.jpg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/wuxixdc/164236#/job/52ba4030-b3e0-4e18-bc94-37ad9fe7cb9b",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "药物分析",
+        "药物化学"
+      ],
+      "graduation_requirement": "2027届-研发-小分子研发分析制备纯化方向-XDC",
+      "major_requirement": "专业方向： 天然药物/产物化学、药物化学、有机化学、分析化学、药物分析、制药工程及相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "有机化学及药物化学",
+        "色谱分离原理",
+        "HPLC/UPLC 分析",
+        "制备液相色谱或柱层析",
+        "实验设计意识",
+        "阅读英文专业文献",
+        "英文技术交流和写作能力"
+      ],
+      "posted_at": "2026-11-30T09:00:25",
+      "first_seen_at": "2026-11-30T21:43:35.647045",
+      "last_seen_at": "2026-12-15T20:56:48.077694"
+    },
+    {
+      "id": 1178992,
+      "title": "2027届-多肽和受体平台SD-上海张江(J25536)",
+      "company": "药明康德",
+      "brand": "药明康德",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=a2a8c6e9-5938-42e8-b2dd-048e734ea139",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术",
+        "医学"
+      ],
+      "graduation_requirement": "2027届-多肽和受体平台SD-上海张江(J25536)",
+      "major_requirement": "药理学、生物化学、分子生物学、细胞生物学、免疫学、医学、生物技术、多肽化学等生物相关专业，博士学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分子生物学、生物化学、细胞生物学等实验技术",
+        "分子及细胞水平体外筛选技术",
+        "office常用软件",
+        "生物类常用数据分析软件和统计软件",
+        "多肽与受体相关实验设计和结果分析",
+        "国家英语四级",
+        "书面表达能力",
+        "熟练阅读英文文献"
+      ],
+      "posted_at": "2026-11-27T15:23:03",
+      "first_seen_at": "2026-11-27T22:18:17.627791",
+      "last_seen_at": "2026-12-15T22:30:48.383560"
+    },
+    {
+      "id": 1179316,
+      "title": "药化技术经理(J10816)",
+      "company": "苑东生物",
+      "brand": "苑东生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://eastonpharma.zhiye.com/campus/detail?jobAdId=a43b7b60-50ed-4503-97ff-6adcfe5a32b8",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药物化学、有机化学等相关专业博士；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CADD和经典药物化学分子设计等技术手段进行苗头发现、苗头和先导化合物优化",
+        "专利解读与突破能力",
+        "药理毒理数据的生物学含义与成药属性的关系"
+      ],
+      "posted_at": "2026-11-27T10:35:47",
+      "first_seen_at": "2026-11-27T23:08:36.038959",
+      "last_seen_at": "2026-12-15T20:59:51.794424"
+    },
+    {
+      "id": 1176122,
+      "title": "2027届-TOX项目经理-南通(J25529)",
+      "company": "药明康德",
+      "brand": "药明康德",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=8ae48d73-8be8-42dc-97e3-31188e0b5863",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药项目经理",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "药学"
+      ],
+      "graduation_requirement": "2027届-TOX项目经理-南通(J25529)",
+      "major_requirement": "硕士以上学历。毒理学、药理学、免疫学、药物代谢动力学、生物学、医学等相关学科，有相关课题研究、实验室科研经历者优先。\n毒理学、药理学、免疫学、药物代谢动力学、生物学、医学、药学等相关专业，博士学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文读写与口语表达能力",
+        "文献检索",
+        "上市药物资料检索",
+        "信息归纳总结能力",
+        "Word、Excel、PowerPoint 等办公软件",
+        "数据整理和报告制作能力"
+      ],
+      "posted_at": "2026-11-26T21:14:13",
+      "first_seen_at": "2026-11-26T22:21:57.521758",
+      "last_seen_at": "2026-12-15T22:30:48.383560"
+    },
+    {
+      "id": 1175634,
+      "title": "2027届-本科-动物实验技术员-宁波安评",
+      "company": "康龙化成（宁波）药物开发有限公司",
+      "brand": "康龙化成药物开发",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/a2471141-cfe7-457c-a0bc-068ab5490245",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届-本科-动物实验技术员-宁波安评",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GLP法规",
+        "与工作相关的SOP",
+        "动物抓取保定",
+        "临床观察",
+        "给药",
+        "采血",
+        "称重",
+        "各种生理指标采集",
+        "麻醉",
+        "安乐死"
+      ],
+      "posted_at": "2026-11-26T15:41:18",
+      "first_seen_at": "2026-11-26T21:10:43.936738",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1175783,
+      "title": "2027届-研发-细胞培养方向-生物制药开发及生产业务部",
+      "company": "药明生物",
+      "brand": "药明生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JX6OV1s2QDU1XPLgO38WEBi.jpg",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/wuxibiologics/99961#/job/40969b73-2503-4e33-953a-55dbfa234cd2",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "细胞培养员",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物工程"
+      ],
+      "graduation_requirement": "2027届-研发-细胞培养方向-生物制药开发及生产业务部",
+      "major_requirement": "生物学、生物化学、生物工程专业或相关专业，哺乳动物细胞培养或者微生物发酵工程经验优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "细胞培养",
+        "细胞培养领域所需精深的理论知识",
+        "细胞培养相关边际领域专业知识",
+        "专业领导力",
+        "项目管理",
+        "统筹协调项目内外部资源",
+        "把控项目的关键时间点、整体进度及合同范围及指标",
+        "项目风险控制能力",
+        "英文口语与写作能力"
+      ],
+      "posted_at": "2026-11-26T09:57:05",
+      "first_seen_at": "2026-11-26T21:31:44.759458",
+      "last_seen_at": "2026-12-15T20:52:22.508033"
+    },
+    {
+      "id": 1173208,
+      "title": "分析研究员(J25398)",
+      "company": "扬子江药业集团",
+      "brand": "扬子江药业集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19iNARjfdQBuJhwSNpMgN.png",
+      "company_tags": [],
+      "url": "https://yangzijiang.zhiye.com/campus/detail?jobAdId=bbcedecb-896d-42d9-a524-6dac58c8cffc",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "HPLC/UPLC、PA800 Plus、Maurice、Cary 60等仪器操作与维护",
+        "英文读写能力",
+        "文献查阅能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-11-25T19:02:04",
+      "first_seen_at": "2026-11-25T22:18:44.370645",
+      "last_seen_at": "2026-12-15T22:32:33.503447"
+    },
+    {
+      "id": 1173376,
+      "title": "核酸递送研究员（多肽方向）(J10968)",
+      "company": "迈威生物",
+      "brand": "迈威生物",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://mabwell.zhiye.com/campus/detail?jobAdId=4e8eabe5-8a8b-4189-9dea-ed15388bf97d",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "master",
+      "years_min": 2,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学",
+        "生物工程",
+        "药物化学"
+      ],
+      "graduation_requirement": "2年以上多肽设计、筛选及优化相关研发经验；或具有多肽筛选、靶向肽发现、功能多肽设计及优化经验的优秀应届博士；",
+      "major_requirement": "硕士及以上学历，多肽化学、药物化学、有机化学、生物化学、分子生物学、生物工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "2年以上多肽设计、筛选及优化相关研发经验；或具有多肽筛选、靶向肽发现、功能多肽设计及优化经验的优秀应届博士",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "多肽设计、筛选及优化",
+        "文献调研",
+        "专利分析",
+        "分子设计"
+      ],
+      "posted_at": "2026-11-25T17:03:28",
+      "first_seen_at": "2026-11-25T22:52:37.405867",
+      "last_seen_at": "2026-12-15T21:56:38.981229"
+    },
+    {
+      "id": 1172873,
+      "title": "工艺制剂研究岗",
+      "company": "广州白云山中一药业有限公司",
+      "brand": "广州白云山中一药业",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://gpc.hotjob.cn/SU6a94e5b85e09b14b274b6888/pb/posDetail.html?postId=6b0680e980d178ea73b504d0&postType=campus",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "制剂研发",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药物制剂"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "制剂或制剂技术及相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "药物研发的相关药政法规和技术指导原则",
+        "药物各种剂型技术",
+        "独立开发药物制剂工艺的能力"
+      ],
+      "posted_at": "2026-11-25T14:32:04",
+      "first_seen_at": "2026-11-25T21:29:35.111574",
+      "last_seen_at": "2026-12-14T19:22:57.336188"
+    },
+    {
+      "id": 1173361,
+      "title": "抗体研发科学家",
+      "company": "优宁维",
+      "brand": "优宁维",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wVB1F1s3Xa01T1b7F2boXKQ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://univhr.zhiye.com/campus/detail?jobAdId=31fc2aab-1456-426d-82d8-68968a16ee41",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 3,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物工程",
+        "医学",
+        "药学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "免疫学、分子生物学、细胞生物学、生物工程、药学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届博士或具备 1–3 年抗体研发工业界经验均可",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "杂交瘤",
+        "噬菌体展示",
+        "单 B 细胞测序",
+        "分子克隆",
+        "重组抗体或蛋白表达纯化",
+        "抗体表征与功能评价的主流方法",
+        "英文文献阅读",
+        "技术写作"
+      ],
+      "posted_at": "2026-11-25T09:40:12",
+      "first_seen_at": "2026-11-25T22:51:08.300361",
+      "last_seen_at": "2026-12-15T22:24:29.948366"
+    },
+    {
+      "id": 1169418,
+      "title": "酶工程副研究员（AI辅助）(J26839)",
+      "company": "华大基因",
+      "brand": "华大基因",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genomics.zhiye.com/campus/detail?jobAdId=b54fc875-7c24-49bf-a427-8b5049478b70",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物信息学",
+        "合成生物学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "生物化学、酶工程、分子生物学、合成生物学、生物信息学、计算生物学、有机化学等相关专业，博士学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "蛋白表达纯化",
+        "酶学表征",
+        "AI辅助蛋白设计",
+        "生物信息学分析"
+      ],
+      "posted_at": "2026-11-24T13:34:44",
+      "first_seen_at": "2026-11-24T22:03:54.756558",
+      "last_seen_at": "2026-12-15T21:16:21.783243"
+    },
+    {
+      "id": 1167307,
+      "title": "研发助理（有机合成）",
+      "company": "西南化工研究设计院有限公司",
+      "brand": "西南化工研究设计院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228492929927220373",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "化学",
+        "高分子材料与工程",
+        "药物化学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生，有机化学、有机合成、药物化学、高分子、材料学等；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "HSE相关的法律法规和理论知识"
+      ],
+      "posted_at": "2026-11-24T00:00:00",
+      "first_seen_at": "2026-11-24T19:00:19.550103",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1166055,
+      "title": "工业管培生（山东）",
+      "company": "九州通医药",
+      "brand": "九州通医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rbjTu33kmwc1Q8rY61Oqp8R.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/jointown/141506#/job/24b4a6a3-5b51-40c8-be4f-1f77c083edf9",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药品注册",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "药学",
+        "药物制剂",
+        "药事管理",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药学、药物制剂、药物分析、药事管理、制药工程等药学相关专业；\n院校与专业：211 / 985 院校药学相关专业毕业，专业基础扎实；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GMP、药典、质量管理体系基础知识",
+        "英语 CET-6 ≥580 分",
+        "英文质量文档读写与翻译能力",
+        "Word、Excel、PPT 等办公软件",
+        "文档编写"
+      ],
+      "posted_at": "2026-11-23T15:24:46",
+      "first_seen_at": "2026-11-23T22:01:32.155633",
+      "last_seen_at": "2026-12-15T19:50:12.976328"
+    },
+    {
+      "id": 1166056,
+      "title": "工业管培生（山东）",
+      "company": "九州通医药",
+      "brand": "九州通医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rbjTu33kmwc1Q8rY61Oqp8R.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/jointown/141506#/job/49108bb6-1a63-412a-916e-0e8bd8960f38",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "制剂研发",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学工程与工艺",
+        "制药工程",
+        "药学",
+        "药物制剂"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药物制剂、药学、制药工程、化学工程与工艺等相关专业；掌握处方设计、辅料特性、制剂单元操作及药物分析基础理论；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "处方设计",
+        "辅料特性",
+        "制剂单元操作",
+        "药物分析基础理论",
+        "药物研发或药品生产 GMP 基本要求",
+        "基础中英文文献阅读能力",
+        "动手实操能力",
+        "实验安全意识",
+        "Office"
+      ],
+      "posted_at": "2026-11-23T15:07:03",
+      "first_seen_at": "2026-11-23T22:01:32.155633",
+      "last_seen_at": "2026-12-15T19:50:12.976328"
+    },
+    {
+      "id": 1166057,
+      "title": "工业管培生（北京）",
+      "company": "九州通医药",
+      "brand": "九州通医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rbjTu33kmwc1Q8rY61Oqp8R.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/jointown/141506#/job/e07be385-bd61-4ac8-84f4-22d92d42935d",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "药学",
+        "药物制剂",
+        "药事管理",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药学、药物制剂、药物分析、药事管理、制药工程等药学相关专业；\n院校与专业：211 / 985 院校药学相关专业毕业，专业基础扎实",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Word、Excel、PPT 等办公软件",
+        "英语 CET-6",
+        "英文质量文档读写与翻译能力",
+        "GMP、药典、质量管理体系基础知识",
+        "英文质量 / 认证法规阅读",
+        "文档编写"
+      ],
+      "posted_at": "2026-11-23T15:06:16",
+      "first_seen_at": "2026-11-23T22:01:32.155633",
+      "last_seen_at": "2026-12-15T19:50:12.976328"
+    },
+    {
+      "id": 1166435,
+      "title": "2027届-研究员III-CMC(J10527)",
+      "company": "科济药业",
+      "brand": "科济药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://carsgen.zhiye.com/zpdetail/271000830",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "生物工程",
+        "生物医药数据科学"
+      ],
+      "graduation_requirement": "2027届-研究员III-CMC(J10527)",
+      "major_requirement": "博士学位，免疫学、细胞生物学、制药工程、生物工程等生物医药相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "细胞培养经验",
+        "流式细胞分析",
+        "qPCR",
+        "Western",
+        "CAR T细胞制备工艺",
+        "细胞基因敲入与敲除技术",
+        "质粒载体构建、发酵、纯化等工艺开发流程",
+        "各类数据分析软件",
+        "office办公软件",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T23:16:54.248843",
+      "last_seen_at": "2026-12-15T20:04:08.584281"
+    },
+    {
+      "id": 1166341,
+      "title": "科伦博泰-抗体评价助理科学家/科学家(J12791)",
+      "company": "科伦博泰",
+      "brand": "科伦博泰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://kelunbotai.zhiye.com/zpdetail/230870197",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届硕士、博士；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "抗体/大分子开发及评价方法",
+        "文献调研",
+        "trouble shooting",
+        "英语读写能力"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T22:55:35.105292",
+      "last_seen_at": "2026-12-15T19:24:58.703690"
+    },
+    {
+      "id": 1161387,
+      "title": "2027届-有机工艺高级研究员-天津(J25483)",
+      "company": "药明康德",
+      "brand": "药明康德",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=4d63abb3-f460-48a4-948d-0cf03a477204",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "应用化学",
+        "制药工程",
+        "药物化学"
+      ],
+      "graduation_requirement": "2027届-有机工艺高级研究员-天津(J25483)",
+      "major_requirement": "有机化学、药物化学、制药工程、应用化学、化学工程及工艺等化学相关专业博士学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "有机合成功底",
+        "有机合成机理与工艺放大的底层逻辑",
+        "各类单元操作与工艺开发方法"
+      ],
+      "posted_at": "2026-11-20T14:21:17",
+      "first_seen_at": "2026-11-20T22:25:09.937531",
+      "last_seen_at": "2026-12-15T22:30:48.383560"
+    },
+    {
+      "id": 1157197,
+      "title": "DMPK药代动力学研究员",
+      "company": "恒瑞医药",
+      "brand": "恒瑞医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hengrui/145997#/job/b7649654-bcdf-47a5-ba52-ef70ad984581",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "药代动力学、药理学、药学、药物分析等相关专业博士应届毕业生",
+      "major_requirement": "药代动力学、药理学、药学、药物分析等相关专业博士应届毕业生；学习阶段有药代动力学相关课题，具备扎实的药代理论与科学思辨能力，或上述相关专业有相关经验硕士，学习期间或工作期间独立承担完整 PK 项目、撰写报告，参与非临床研究；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "ADME",
+        "药代动力学理论",
+        "体内外 PK 实验设计逻辑",
+        "WinNonlin",
+        "LC‑MS/MS 定量分析实践",
+        "英文读写能力",
+        "数据解读、偏差溯源能力"
+      ],
+      "posted_at": "2026-11-19T15:24:06",
+      "first_seen_at": "2026-11-19T21:26:11.361864",
+      "last_seen_at": "2026-12-15T19:40:52.166263"
+    },
+    {
+      "id": 1158618,
+      "title": "生物实验研究员(007171)",
+      "company": "海思科",
+      "brand": "海思科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jxHD3vv3iMVIMeQijF18.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU6663b85a1eb8051cd22556e3/pb/posDetail.html?postId=6afe5c951a94d530979c015d&postType=society",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术",
+        "生物工程",
+        "药学"
+      ],
+      "graduation_requirement": "本科应届，生物技术、生物工程、分子生物、药学等相关专业",
+      "major_requirement": "本科应届，生物技术、生物工程、分子生物、药学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "本科应届……无正式工作经验亦可",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "细胞、分子生物基础实验操作",
+        "Excel 数据处理"
+      ],
+      "posted_at": "2026-11-19T10:18:55",
+      "first_seen_at": "2026-11-20T01:24:43.111165",
+      "last_seen_at": "2026-12-12T03:22:39.905621"
+    },
+    {
+      "id": 1158619,
+      "title": "生物筛选研究员（2027年应届生需实习）(007170)",
+      "company": "海思科",
+      "brand": "海思科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jxHD3vv3iMVIMeQijF18.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU6663b85a1eb8051cd22556e3/pb/posDetail.html?postId=6afe5b81500f5e5fede042d2&postType=society",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术"
+      ],
+      "graduation_requirement": "生物筛选研究员（2027年应届生需实习）(007170)\n硕士及以上应届",
+      "major_requirement": "硕士及以上应届，生物化学与分子生物学、细胞生物学、生物技术等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "qPCR",
+        "ELISA",
+        "WB",
+        "细胞或组织样本相关实验",
+        "细胞培养",
+        "分子生物学基础实验技能",
+        "独立设计简单预实验",
+        "分析实验问题的能力",
+        "Excel",
+        "GraphPad Prism",
+        "文献查阅能力"
+      ],
+      "posted_at": "2026-11-19T10:14:21",
+      "first_seen_at": "2026-11-20T01:24:43.111165",
+      "last_seen_at": "2026-12-12T03:22:25.546648"
+    },
+    {
+      "id": 1157914,
+      "title": "AIDD研究员(J16888)",
+      "company": "中国生物制药",
+      "brand": "中国生物制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2teIzq1zb5dw1PWYx91bUirc.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cttq.zhiye.com/campus/detail?jobAdId=c09d5d72-b43e-457f-ab83-bb4194de3e6f",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学",
+        "生物信息学",
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "硕士学历，计算化学、计算生物学、结构生物学、药物化学、生物信息学或相关专业，主导或深度参与过至少一个从靶点结构到候选分子优化的完整计算项目；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SBDD",
+        "基于结构的药物设计全流程",
+        "蛋白结构准备与口袋分析",
+        "分子对接",
+        "相互作用指纹分析",
+        "基于结构的虚拟筛选与 hit 优先级排序",
+        "分子动力学模拟（MD）",
+        "自由能微扰（FEP）",
+        "MM/GBSA/PBSA",
+        "药效团建模",
+        "骨架跃迁与片段生长",
+        "AI 分子生成/优化工具",
+        "基于物理的计算方法",
+        "蛋白结构预测",
+        "分子生成",
+        "Schrödinger（Maestro/Glide/Desmond）",
+        "MOE",
+        "Discovery Studio",
+        "Rosetta",
+        "AutoDock/Vina",
+        "GROMACS",
+        "AMBER/OpenMM",
+        "Python",
+        "数据处理",
+        "脚本编写",
+        "计算流程自动化",
+        "Linux 环境",
+        "HPC/GPU 集群作业提交"
+      ],
+      "posted_at": "2026-11-19T09:34:56",
+      "first_seen_at": "2026-11-19T22:21:56.102289",
+      "last_seen_at": "2026-12-15T20:46:33.981290"
+    },
+    {
+      "id": 1157915,
+      "title": "AIDD科学家(J16887)",
+      "company": "中国生物制药",
+      "brand": "中国生物制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2teIzq1zb5dw1PWYx91bUirc.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cttq.zhiye.com/campus/detail?jobAdId=f2202d34-f0a2-4143-8692-493a9a227905",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "生物信息学",
+        "药物化学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "博士学历，计算化学、计算生物学、结构生物学、药物化学、生物信息学或相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SBDD 实操能力",
+        "基于结构的药物设计全流程",
+        "蛋白结构准备与口袋分析",
+        "分子对接",
+        "相互作用指纹分析",
+        "基于结构的虚拟筛选与 hit 优先级排序",
+        "Schrödinger（Maestro/Glide/Desmond）",
+        "MOE",
+        "Discovery Studio",
+        "Rosetta",
+        "AutoDock/Vina",
+        "GROMACS",
+        "AMBER/OpenMM",
+        "Python",
+        "数据处理",
+        "脚本编写",
+        "计算流程自动化",
+        "Linux 环境",
+        "HPC/GPU 集群作业提交"
+      ],
+      "posted_at": "2026-11-19T09:30:36",
+      "first_seen_at": "2026-11-19T22:21:56.102289",
+      "last_seen_at": "2026-12-15T20:46:33.981290"
+    },
+    {
+      "id": 1154245,
+      "title": "类器官高级研究员(J12306)",
+      "company": "启瑞集团",
+      "brand": "启瑞集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://zyqrpharma1.zhiye.com/campus/detail?jobAdId=fcc26f40-25d4-46dc-8f63-1b391d238eb8",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "博士，细胞生物学、发育生物学、组织工程或相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "类器官培养",
+        "组织染色与成像",
+        "分子检测",
+        "实验设计",
+        "数据分析"
+      ],
+      "posted_at": "2026-11-18T13:14:31",
+      "first_seen_at": "2026-11-18T22:51:30.885751",
+      "last_seen_at": "2026-12-15T19:15:28.970432"
+    },
+    {
+      "id": 1154503,
+      "title": "人福医药-葛店人福-注册专员(J34384)",
+      "company": "人福医药",
+      "brand": "人福医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sJ76MoZIIm1MlMEJ43nHEz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://renfu.zhiye.com/campus/detail?jobAdId=1f6f7eed-cf46-4f52-9bc5-b8993411d01d",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药品注册",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士学历，药物分析、分析化学或药学相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 9000,
+      "skills": [
+        "英语读写能力",
+        "CET-6 500分以上",
+        "雅思6.5分以上",
+        "药品注册流程"
+      ],
+      "posted_at": "2026-11-18T10:23:44",
+      "first_seen_at": "2026-11-18T23:19:47.505539",
+      "last_seen_at": "2026-12-15T22:06:23.935460"
+    },
+    {
+      "id": 1154119,
+      "title": "人福医药-葛店人福-注册专员(J34384)",
+      "company": "葛店人福",
+      "brand": "葛店人福",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://cmhk.zhiye.com/campus/detail?jobAdId=74a233d4-a9ac-4f0e-99ce-6ac4620365d6",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药品注册",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士学历，药物分析、分析化学或药学相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语读写能力",
+        "CET-6 500分以上",
+        "雅思6.5分以上",
+        "药品注册流程"
+      ],
+      "posted_at": "2026-11-18T10:23:44",
+      "first_seen_at": "2026-11-18T22:32:12.364201",
+      "last_seen_at": "2026-12-15T20:30:58.010685"
+    },
+    {
+      "id": 1154504,
+      "title": "人福医药-葛店人福-分析专员(J34383)",
+      "company": "葛店人福",
+      "brand": "葛店人福",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sJ76MoZIIm1MlMEJ43nHEz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://renfu.zhiye.com/campus/detail?jobAdId=2bbccac7-2284-4bc8-8f1a-f8f8725e89ab",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药学、药物分析、分析化学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "药物分析课题经历",
+        "色谱理论基础",
+        "气相/液相仪器的维护方法",
+        "简单维修手段",
+        "独立的科研能力"
+      ],
+      "posted_at": "2026-11-18T10:18:37",
+      "first_seen_at": "2026-11-18T23:19:47.505539",
+      "last_seen_at": "2026-12-15T22:06:23.935460"
+    },
+    {
+      "id": 1154120,
+      "title": "人福医药-葛店人福-分析专员(J34383)",
+      "company": "葛店人福",
+      "brand": "葛店人福",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://cmhk.zhiye.com/campus/detail?jobAdId=b35e185e-1b44-443e-8deb-e0eb87fb55f9",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士学历，药学、药物分析、分析化学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7500,
+      "salary_max": 9000,
+      "skills": [
+        "色谱理论基础",
+        "药物分析课题经历",
+        "气相/液相仪器的维护方法",
+        "简单维修手段",
+        "独立的科研能力"
+      ],
+      "posted_at": "2026-11-18T10:18:37",
+      "first_seen_at": "2026-11-18T22:32:12.364201",
+      "last_seen_at": "2026-12-15T20:30:58.010685"
+    },
+    {
+      "id": 1153221,
+      "title": "药品分析研究员",
+      "company": "上海现代药物制剂工程研究中心有限公司",
+      "brand": "上海现代药物制剂工程研究中心",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227616927055350925",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，药物分析、分析化学、药学、有机化学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "HPLC、GC、UV等分析仪器",
+        "仪器故障排查及日常维护保养",
+        "分析方法开发能力",
+        "方法学验证",
+        "数据分析",
+        "药物开发流程及国内外相关分析方法的法规和指南"
+      ],
+      "posted_at": "2026-11-18T00:00:00",
+      "first_seen_at": "2026-11-18T21:37:22.332542",
+      "last_seen_at": "2026-12-15T19:25:50.817746"
+    },
+    {
+      "id": 1153191,
+      "title": "药品分析研究员",
+      "company": "上海现代药物制剂工程研究中心有限公司",
+      "brand": "上海现代药物制剂工程研究中心",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227616927055350925",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物分析",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "药物分析"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，药物分析、分析化学、药学、有机化学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "使用与维护HPLC、GC等分析仪器",
+        "仪器故障排查及日常维护保养",
+        "分析方法开发能力",
+        "方法学验证和数据分析",
+        "药物开发流程及国内外相关分析方法的法规和指南"
+      ],
+      "posted_at": "2026-11-18T00:00:00",
+      "first_seen_at": "2026-11-18T20:59:10.809854",
+      "last_seen_at": "2026-12-15T19:23:20.993314"
+    },
+    {
+      "id": 1150159,
+      "title": "临床科研主管/经理(J28990)",
+      "company": "华大基因",
+      "brand": "华大基因",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genomics.zhiye.com/campus/detail?jobAdId=6bd60caa-dff5-44b7-8fbd-ce8a95c80e5e",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物信息工程师",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "数学类",
+        "生物信息学",
+        "临床医学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "博士学历，临床医学、肿瘤学、生物学、遗传学、生物信息学、病理学、数学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "高通量测序技术",
+        "分子诊断相关技术",
+        "中英文文献调研能力",
+        "英语听说读写能力",
+        "常用生物信息分析算法及工具",
+        "多组学数据深度分析与挖掘",
+        "对外沟通",
+        "商务洽谈",
+        "跨机构协作能力"
+      ],
+      "posted_at": "2026-11-17T17:44:57",
+      "first_seen_at": "2026-11-17T22:26:13.839115",
+      "last_seen_at": "2026-12-15T21:16:21.783243"
+    },
+    {
+      "id": 1151004,
+      "title": "2027届校招-高级工艺工程师（博士）(J11063)",
+      "company": "瑞普生物",
+      "brand": "瑞普生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/18mJgQ3WkCiK3G6w9RCQpTK.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ringpu.zhiye.com/campus/detail?jobAdId=a5d54b02-ae61-4932-99c0-1e09287bc564",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "合成生物学"
+      ],
+      "graduation_requirement": "2027届校招-高级工艺工程师（博士）(J11063)",
+      "major_requirement": "博士学历，酶工程、生物催化、生物化工、合成生物学、微生物学或结构生物学相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "P450酶（尤其是甾体/维生素D类羟化酶）或类似氧化还原酶的实际改造经验"
+      ],
+      "posted_at": "2026-11-17T13:32:17",
+      "first_seen_at": "2026-11-17T23:35:44.345820",
+      "last_seen_at": "2026-12-15T22:02:20.362478"
+    },
+    {
+      "id": 1153439,
+      "title": "新药发现部药化研究员-D9199V",
+      "company": "华润双鹤药业股份有限公司",
+      "brand": "华润双鹤药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227512178607918238",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药物化学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "有机化学、药物化学或相关专业博士学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 16000,
+      "skills": [
+        "相关数据库",
+        "文献检索及信息调研能力",
+        "有机合成",
+        "中英文沟通能力",
+        "书面表达能力"
+      ],
+      "posted_at": "2026-11-17T12:50:24",
+      "first_seen_at": "2026-11-18T21:47:06.843678",
+      "last_seen_at": "2026-12-15T19:09:46.414980"
+    },
+    {
+      "id": 1153440,
+      "title": "研发管培生-Z8440C",
+      "company": "华润双鹤药业股份有限公司",
+      "brand": "华润双鹤药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227466200714578091",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "临床医学类",
+        "药学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药学类、临床医学类、生物类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [],
+      "posted_at": "2026-11-17T12:48:36",
+      "first_seen_at": "2026-11-18T21:47:06.843678",
+      "last_seen_at": "2026-12-15T19:09:46.414980"
+    },
+    {
+      "id": 1150566,
+      "title": "体外功能验证研究员",
+      "company": "赛业生物",
+      "brand": "赛业生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9srZI2zrGpC4cDp4o1ngRzt.ico",
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/cyagen/100174#/job/42b9ed18-5b41-48e6-a982-92c169505637",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术"
+      ],
+      "graduation_requirement": "工作经验不限，优秀应届毕业生亦可。",
+      "major_requirement": "硕士学历，免疫学、细胞生物学、分子生物学、生物技术、抗体工程或相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "工作经验不限，优秀应届毕业生亦可",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "实验操作能力",
+        "方案设计能力"
+      ],
+      "posted_at": "2026-11-17T11:38:03",
+      "first_seen_at": "2026-11-17T22:37:56.079377",
+      "last_seen_at": "2026-12-15T19:30:18.887806"
+    },
+    {
+      "id": 1151068,
+      "title": "细胞实验助理研究员(J10227)",
+      "company": "维亚生物",
+      "brand": "维亚生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wVB1F1s3Xa01T1b7F2boXKQ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://viva.zhiye.com/campus/detail?jobAdId=4dea79c4-e657-44ae-98df-645742bb0bdb",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学",
+        "药学"
+      ],
+      "graduation_requirement": "应届本科",
+      "major_requirement": "应届本科，生物化学、药学、生物学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-17T10:42:02",
+      "first_seen_at": "2026-11-17T23:39:52.062673",
+      "last_seen_at": "2026-12-15T22:16:28.271084"
+    },
+    {
+      "id": 1151069,
+      "title": "DNA编码化合物库（DEL）筛选研究员(J10186)",
+      "company": "维亚生物",
+      "brand": "维亚生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wVB1F1s3Xa01T1b7F2boXKQ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://viva.zhiye.com/campus/detail?jobAdId=72e46a53-b06c-4c01-8ee5-38049c6dc30e",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "理学",
+        "生物工程",
+        "药学",
+        "药物化学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "生物学、药学、生物化学、分子生物学、生物工程或药物化学等相关专业，硕士学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PCR / qPCR",
+        "SDS-PAGE",
+        "琼脂糖凝胶电泳",
+        "NGS 文库构建",
+        "数据处理软件与绘图软件",
+        "英语四级"
+      ],
+      "posted_at": "2026-11-17T10:28:31",
+      "first_seen_at": "2026-11-17T23:39:52.062673",
+      "last_seen_at": "2026-12-15T22:16:28.271084"
+    },
+    {
+      "id": 1149725,
+      "title": "化学合成高级研究员-B4099I",
+      "company": "华润双鹤药业股份有限公司",
+      "brand": "华润双鹤药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227465310767155360",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "master",
+      "years_min": 2,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药学",
+        "药物化学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，有机化学、药物化学、药学、核酸化学等相关专业；从事相关研究2年及以上。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "从事相关研究2年及以上",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "核酸化学",
+        "糖化学",
+        "磷化学",
+        "抗病毒药物化学",
+        "GalNAc/其他糖类/亲脂等",
+        "核酸/核苷合成经验",
+        "保护和脱保护策略",
+        "纯化经验",
+        "表征经验",
+        "文献查阅",
+        "路线设计",
+        "化学合成和纯化的基本技术",
+        "分析质控手段（如HPLC、MS、NMR等）",
+        "小核酸药物的化学修饰策略和修饰模式",
+        "CDE、FDA、EMA等监管机构对于小核酸药物CMC的要求"
+      ],
+      "posted_at": "2026-11-17T05:04:49",
+      "first_seen_at": "2026-11-17T21:59:05.830156",
+      "last_seen_at": "2026-12-15T19:09:46.414980"
+    },
+    {
+      "id": 1149350,
+      "title": "研发管培生",
+      "company": "华润双鹤",
+      "brand": "华润双鹤",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://runjob.crc.com.cn#/RecruitDetail?id=2122557651262259203&websiteId=1920363825775591425&typeId=A02",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "临床医学类",
+        "药学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "药学类、临床医学类、生物类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-17T00:00:00",
+      "first_seen_at": "2026-11-17T20:45:59.436961",
+      "last_seen_at": "2026-12-15T19:07:38.611138"
+    }
+  ]
+}

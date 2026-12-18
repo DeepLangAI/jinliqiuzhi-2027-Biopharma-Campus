@@ -1,8 +1,8 @@
 # 2027 生物医药校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的生物医药方向的校招岗位，共 71 个，每天自动更新。
+最近 30 天企业官网新发布的生物医药方向的校招岗位，共 66 个，每天自动更新。
 
-最近更新：2026-12-17（北京时间）
+最近更新：2026-12-18（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_biopharma_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -33,11 +33,11 @@
 ## 目录
 
 - [药理毒理研究员](#药理毒理研究员)（16）
-- [药物分析](#药物分析)（14）
+- [药物分析](#药物分析)（12）
 - [医药研发](#医药研发)（11）
-- [生物学研究人员](#生物学研究人员)（9）
+- [生物学研究人员](#生物学研究人员)（8）
 - [药物合成](#药物合成)（6）
-- [药品注册](#药品注册)（5）
+- [药品注册](#药品注册)（3）
 - [制剂研发](#制剂研发)（3）
 - [药品生产](#药品生产)（1）
 - [其他](#其他)（6）
@@ -46,10 +46,10 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 国科赛赋河北 | 试验技术员（京南）(J11196) | 廊坊 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214911.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 上海益诺思生物技术 | 病理诊断负责人（上海）(J11043) | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209372.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 上海益诺思生物技术 | 病理诊断负责人（上海）(J11043) | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 上海益诺思生物技术 | 毒理专题负责人（上海）(J11039) | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209374.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
-| 上海益诺思生物技术 | 毒理专题负责人（上海）(J11039) | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209092.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 药明康德 | 2027届-病理研究员（病理技术管培生）(J25613) | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208445.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 苑东生物 | 药代研究员(J10821) | 上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1203776.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 翰森制药 | 药理药效科学家（博士）(J17200) | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1205606.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%90%86%E6%AF%92%E7%90%86%E7%A0%94%E7%A9%B6%E5%91%98) |
@@ -67,6 +67,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 上海益诺思生物技术 | 质量控制员 | 南通 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213628.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
 | 翰森制药 | 理化分析工程师（硕士）(J17178) | 常州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
 | 康龙化成科技发展 | 2027届-博士-核磁分析员-大分子药物-宁波 | 宁波 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1197048.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
 | 药明康德 | LC-MS 管培生(J25586) | 上海 | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1194074.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
@@ -77,10 +78,7 @@
 | 药明合联 | 2027届-研发-小分子研发分析特殊测试方向-XDC | 无锡 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183252.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
 | 药明合联 | 2027届-研发-小分子研发分析制备纯化方向-XDC | 无锡 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183251.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
 | 扬子江药业集团 | 分析研究员(J25398) | 上海 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173208.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
-| 葛店人福 | 人福医药-葛店人福-分析专员(J34383) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154504.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
-| 葛店人福 | 人福医药-葛店人福-分析专员(J34383) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
-| 上海现代药物制剂工程研究中心 | 药品分析研究员 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153221.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
-| 上海现代药物制剂工程研究中心 | 药品分析研究员 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153191.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
+| 药明康德 | 2027届-分析高级研究员-天津(J25478) | 天津 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157977.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%88%86%E6%9E%90) |
 
 ## 医药研发
 
@@ -102,15 +100,14 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 睿智医药 | 免疫学研究员（2027届） | 上海 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213610.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 首都医科大学附属北京安定医院 | 2027北京市重点实验室科研岗（编内） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200651.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 中粮 | 营养科学基础研究中心博士后 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 中粮 | 营养科学基础研究中心博士后 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1185706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 中粮 | 营养科学基础研究中心博士后 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1184511.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 南京北斗人力资源管理 | 生物医学工程学院 科研人员 | 苏州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1193257.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
-| 药明康德 | 2027届-多肽和受体平台SD-上海张江(J25536) | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178992.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 华大基因 | 酶工程副研究员（AI辅助）(J26839) | 常州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169418.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 | 海思科 | 生物实验研究员(007171) | 成都 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
-| 启瑞集团 | 类器官高级研究员(J12306) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98) |
 
 ## 药物合成
 
@@ -130,8 +127,6 @@
 | 特宝生物 | 27校招-药品注册专员 | 厦门 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E5%93%81%E6%B3%A8%E5%86%8C) |
 | 国药集团北京华邈药业 | 药物警戒专员 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209089.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E5%93%81%E6%B3%A8%E5%86%8C) |
 | 九州通医药 | 工业管培生（山东） | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166055.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E5%93%81%E6%B3%A8%E5%86%8C) |
-| 人福医药 | 人福医药-葛店人福-注册专员(J34384) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154503.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E5%93%81%E6%B3%A8%E5%86%8C) |
-| 葛店人福 | 人福医药-葛店人福-注册专员(J34384) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E5%93%81%E6%B3%A8%E5%86%8C) |
 
 ## 制剂研发
 
@@ -151,8 +146,8 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 上海益诺思生物技术 | 质量控制员 | 南通 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=other) |
 | 国药集团北京华邈药业 | 药物警戒专员 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=other) |
-| 上海益诺思生物技术 | QA检查员（南通） | 南通 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209373.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=other) |
 | 九州通医药 | 工业管培生（北京） | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166057.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=other) |
 | 中国计量科学研究院 | 生命健康 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188094.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E7%94%9F%E7%89%A9%E4%BF%A1%E6%81%AF%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 药明康德 | 2027届-TOX项目经理-南通(J25529) | 南通 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176122.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E5%8C%BB%E8%8D%AF%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86) |

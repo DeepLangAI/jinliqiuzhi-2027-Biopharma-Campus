@@ -1,7 +1,305 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216702,
+      "title": "病毒上游研发工程师（2027届 苏州）(J12262)",
+      "company": "苏州博腾生物",
+      "brand": "苏州博腾生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gS6KC30yOjz8d6ET2Zzx2h.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://porton.zhiye.com/campus/detail?jobAdId=3310e3a7-7435-4c17-810c-54575c373b50",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "细胞培养员",
+      "education_min": "bachelor",
+      "years_min": 1,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "生物工程",
+        "药学"
+      ],
+      "graduation_requirement": "病毒上游研发工程师（2027届 苏州）(J12262)",
+      "major_requirement": "生物、药学、制药等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "具备 1 年及以上相关工作经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "研发常规流程与工艺开发整体要点",
+        "293/293T 悬浮、贴壁细胞培养",
+        "慢病毒、逆转录病毒载体包装原理与技术",
+        "英语六级及以上",
+        "研发类英文文献、方案、报告等资料研读",
+        "中英双语工艺开发相关文件撰写",
+        "英文工作交流"
+      ],
+      "posted_at": "2026-12-18T12:08:37",
+      "first_seen_at": "2026-12-18T22:06:20.615833",
+      "last_seen_at": "2026-12-18T22:07:41.550381"
+    },
+    {
+      "id": 1215495,
+      "title": "质量管理员",
+      "company": "国药控股股份有限公司",
+      "brand": "国药控股",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231978506861414546",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "药学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "国家药品管理的各项法规",
+        "文字撰写",
+        "沟通能力",
+        "主流办公软件"
+      ],
+      "posted_at": "2026-12-18T08:19:25",
+      "first_seen_at": "2026-12-18T19:24:40.495434",
+      "last_seen_at": "2026-12-18T19:25:46.424515"
+    },
+    {
+      "id": 1215412,
+      "title": "质量管理员",
+      "company": "国药控股股份有限公司",
+      "brand": "国药控股",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231978506861414546",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "研究生及以上学历，药学等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "国家药品管理的各项法规",
+        "文字撰写",
+        "沟通能力",
+        "主流办公软件"
+      ],
+      "posted_at": "2026-12-18T08:19:25",
+      "first_seen_at": "2026-12-18T19:22:16.118167",
+      "last_seen_at": "2026-12-18T19:23:33.237838"
+    },
+    {
+      "id": 1216703,
+      "title": "金属催化工程师（2027届 上海）(J12261)",
+      "company": "博腾股份",
+      "brand": "博腾股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gS6KC30yOjz8d6ET2Zzx2h.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://porton.zhiye.com/campus/detail?jobAdId=e07e092c-e2a0-4a72-9c6e-6c33655fed59",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "master",
+      "years_min": 1,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学"
+      ],
+      "graduation_requirement": "金属催化工程师（2027届 上海）(J12261)\n工作年限：应届毕业生",
+      "major_requirement": "硕士研究生及以上学历，有机化学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "硕士具有1年以上相关工作经验，或具有有机化学博士学位，并具备金属催化相关研究背景",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "金属催化相关反应机理",
+        "查阅文献",
+        "设计筛选方案",
+        "根据实验结果调整和优化后续实验方案",
+        "实验操作",
+        "数据分析",
+        "问题解决能力",
+        "金属催化相关研究背景"
+      ],
+      "posted_at": "2026-12-18T06:28:00",
+      "first_seen_at": "2026-12-18T22:06:20.615833",
+      "last_seen_at": "2026-12-18T22:07:49.112151"
+    },
+    {
+      "id": 1216746,
+      "title": "合成助理研究员（库合成）(J10240)",
+      "company": "维亚生物",
+      "brand": "维亚生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wVB1F1s3Xa01T1b7F2boXKQ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://viva.zhiye.com/campus/detail?jobAdId=6c5945ef-d594-406b-a0f9-3d58cbde7fc7",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "制药工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "化学、有机化学、制药工程等化学相关专业，本科学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "现代有机合成技术",
+        "LCMS、HPLC和NMR等分析技术",
+        "英文文献检索能力",
+        "专利分析",
+        "文献调研",
+        "文献阅读能力"
+      ],
+      "posted_at": "2026-12-18T05:34:11",
+      "first_seen_at": "2026-12-18T22:18:38.801441",
+      "last_seen_at": "2026-12-18T22:19:22.698662"
+    },
     {
       "id": 1214911,
       "title": "试验技术员（京南）(J11196)",
@@ -56,7 +354,7 @@
       ],
       "posted_at": "2026-12-17T09:25:49",
       "first_seen_at": "2026-12-17T21:56:28.550851",
-      "last_seen_at": "2026-12-17T21:57:32.226922"
+      "last_seen_at": "2026-12-18T22:07:22.418291"
     },
     {
       "id": 1213610,
@@ -117,7 +415,7 @@
       ],
       "posted_at": "2026-12-17T07:40:57",
       "first_seen_at": "2026-12-17T19:20:31.445306",
-      "last_seen_at": "2026-12-17T19:21:20.230191"
+      "last_seen_at": "2026-12-18T19:21:12.162378"
     },
     {
       "id": 1213670,
@@ -178,7 +476,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-17T19:24:23.355059"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1213628,
@@ -239,7 +537,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-17T19:22:30.222834"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1209522,
@@ -301,7 +599,7 @@
       ],
       "posted_at": "2026-12-15T08:35:26",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1209523,
@@ -361,7 +659,7 @@
       ],
       "posted_at": "2026-12-15T08:34:47",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1209524,
@@ -423,7 +721,7 @@
       ],
       "posted_at": "2026-12-15T08:19:23",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1209527,
@@ -484,7 +782,7 @@
       ],
       "posted_at": "2026-12-15T07:53:35",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1209528,
@@ -545,7 +843,7 @@
       ],
       "posted_at": "2026-12-15T07:46:56",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1209417,
@@ -604,7 +902,7 @@
       ],
       "posted_at": "2026-12-15T06:19:56",
       "first_seen_at": "2026-12-15T19:31:15.092123",
-      "last_seen_at": "2026-12-17T19:26:20.896456"
+      "last_seen_at": "2026-12-18T19:27:00.955724"
     },
     {
       "id": 1209089,
@@ -661,7 +959,7 @@
       ],
       "posted_at": "2026-12-15T06:19:56",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1210256,
@@ -732,7 +1030,7 @@
       ],
       "posted_at": "2026-12-15T06:17:29",
       "first_seen_at": "2026-12-15T20:52:22.508033",
-      "last_seen_at": "2026-12-17T20:49:32.804549"
+      "last_seen_at": "2026-12-18T20:51:40.471546"
     },
     {
       "id": 1209372,
@@ -796,7 +1094,7 @@
       ],
       "posted_at": "2026-12-15T06:08:45",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1209090,
@@ -859,7 +1157,7 @@
       ],
       "posted_at": "2026-12-15T06:08:45",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1209374,
@@ -917,7 +1215,7 @@
       ],
       "posted_at": "2026-12-15T03:37:18",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1208445,
@@ -985,7 +1283,7 @@
       ],
       "posted_at": "2026-12-14T02:15:11",
       "first_seen_at": "2026-12-14T22:34:20.510708",
-      "last_seen_at": "2026-12-17T22:24:19.295985"
+      "last_seen_at": "2026-12-18T22:34:47.059031"
     },
     {
       "id": 1203776,
@@ -1047,7 +1345,7 @@
       ],
       "posted_at": "2026-12-11T07:52:37",
       "first_seen_at": "2026-12-11T17:12:57.366741",
-      "last_seen_at": "2026-12-17T20:40:46.723546"
+      "last_seen_at": "2026-12-18T20:50:56.750372"
     },
     {
       "id": 1203429,
@@ -1118,7 +1416,7 @@
       ],
       "posted_at": "2026-12-11T02:39:49",
       "first_seen_at": "2026-12-11T07:25:02.182922",
-      "last_seen_at": "2026-12-17T22:10:21.048621"
+      "last_seen_at": "2026-12-18T22:18:38.801441"
     },
     {
       "id": 1205606,
@@ -1184,7 +1482,7 @@
       ],
       "posted_at": "2026-12-10T06:07:27",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-17T21:08:20.182048"
+      "last_seen_at": "2026-12-18T21:18:22.932556"
     },
     {
       "id": 1205607,
@@ -1252,7 +1550,7 @@
       ],
       "posted_at": "2026-12-10T05:54:09",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-17T21:08:20.182048"
+      "last_seen_at": "2026-12-18T21:18:22.932556"
     },
     {
       "id": 1200651,
@@ -1308,7 +1606,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-17T19:59:15.213784"
+      "last_seen_at": "2026-12-18T20:07:18.734714"
     },
     {
       "id": 1197588,
@@ -1363,7 +1661,7 @@
       ],
       "posted_at": "2026-12-08T09:01:56",
       "first_seen_at": "2026-12-08T20:07:50.971711",
-      "last_seen_at": "2026-12-17T21:08:20.182048"
+      "last_seen_at": "2026-12-18T21:18:22.932556"
     },
     {
       "id": 1200220,
@@ -1426,7 +1724,7 @@
       ],
       "posted_at": "2026-12-08T07:01:39",
       "first_seen_at": "2026-12-09T20:26:44.752324",
-      "last_seen_at": "2026-12-17T19:20:31.445306"
+      "last_seen_at": "2026-12-18T19:21:12.162378"
     },
     {
       "id": 1200221,
@@ -1491,7 +1789,7 @@
       ],
       "posted_at": "2026-12-08T06:46:51",
       "first_seen_at": "2026-12-09T20:26:44.752324",
-      "last_seen_at": "2026-12-17T19:20:31.445306"
+      "last_seen_at": "2026-12-18T19:21:12.162378"
     },
     {
       "id": 1197048,
@@ -1554,7 +1852,7 @@
       ],
       "posted_at": "2026-12-07T03:37:33",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1193971,
@@ -1627,7 +1925,7 @@
       ],
       "posted_at": "2026-12-05T05:46:42",
       "first_seen_at": "2026-12-05T20:49:10.585818",
-      "last_seen_at": "2026-12-17T21:08:20.182048"
+      "last_seen_at": "2026-12-18T21:18:22.932556"
     },
     {
       "id": 1194074,
@@ -1688,7 +1986,7 @@
       ],
       "posted_at": "2026-12-05T05:27:22",
       "first_seen_at": "2026-12-06T20:05:01.329837",
-      "last_seen_at": "2026-12-17T22:24:19.295985"
+      "last_seen_at": "2026-12-18T22:34:47.059031"
     },
     {
       "id": 1193208,
@@ -1748,7 +2046,7 @@
       ],
       "posted_at": "2026-12-04T02:20:27",
       "first_seen_at": "2026-12-04T20:58:45.166020",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1189085,
@@ -1805,7 +2103,7 @@
       ],
       "posted_at": "2026-12-03T02:51:19",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1189087,
@@ -1862,7 +2160,7 @@
       ],
       "posted_at": "2026-12-03T02:49:29",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1189099,
@@ -1917,7 +2215,7 @@
       ],
       "posted_at": "2026-12-03T02:47:55",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1192782,
@@ -1975,7 +2273,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-17T20:01:59.204452"
+      "last_seen_at": "2026-12-18T19:54:25.456819"
     },
     {
       "id": 1188094,
@@ -2025,7 +2323,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1189380,
@@ -2082,7 +2380,7 @@
       ],
       "posted_at": "2026-12-02T13:31:43",
       "first_seen_at": "2026-12-03T18:13:19.735495",
-      "last_seen_at": "2026-12-17T21:08:20.182048"
+      "last_seen_at": "2026-12-18T21:18:22.932556"
     },
     {
       "id": 1198436,
@@ -2138,7 +2436,7 @@
       ],
       "posted_at": "2026-12-02T03:31:37",
       "first_seen_at": "2026-12-08T20:53:43.951231",
-      "last_seen_at": "2026-12-17T21:56:31.452992"
+      "last_seen_at": "2026-12-18T22:07:25.562634"
     },
     {
       "id": 1186292,
@@ -2198,7 +2496,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:42:16.351321",
-      "last_seen_at": "2026-12-17T19:26:47.675047"
+      "last_seen_at": "2026-12-18T19:27:37.371815"
     },
     {
       "id": 1185706,
@@ -2259,7 +2557,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1184511,
@@ -2320,7 +2618,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:10:21.984254",
-      "last_seen_at": "2026-12-17T19:07:05.085635"
+      "last_seen_at": "2026-12-18T19:06:55.374185"
     },
     {
       "id": 1193257,
@@ -2369,7 +2667,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:58:14",
       "first_seen_at": "2026-12-04T21:07:48.874994",
-      "last_seen_at": "2026-12-17T19:47:13.346582"
+      "last_seen_at": "2026-12-18T21:02:25.135009"
     },
     {
       "id": 1192786,
@@ -2427,7 +2725,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-17T20:01:59.204452"
+      "last_seen_at": "2026-12-18T19:54:25.456819"
     },
     {
       "id": 1192784,
@@ -2485,7 +2783,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-17T20:01:59.204452"
+      "last_seen_at": "2026-12-18T19:54:25.456819"
     },
     {
       "id": 1183427,
@@ -2543,7 +2841,7 @@
       ],
       "posted_at": "2026-11-30T14:02:47",
       "first_seen_at": "2026-11-30T22:08:30.558786",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1183252,
@@ -2614,7 +2912,7 @@
       ],
       "posted_at": "2026-11-30T09:00:25",
       "first_seen_at": "2026-11-30T21:43:35.647045",
-      "last_seen_at": "2026-12-17T20:52:49.349126"
+      "last_seen_at": "2026-12-18T20:53:49.542338"
     },
     {
       "id": 1183251,
@@ -2677,7 +2975,7 @@
       ],
       "posted_at": "2026-11-30T09:00:25",
       "first_seen_at": "2026-11-30T21:43:35.647045",
-      "last_seen_at": "2026-12-17T20:52:49.349126"
+      "last_seen_at": "2026-12-18T20:53:49.542338"
     },
     {
       "id": 1179316,
@@ -2732,7 +3030,7 @@
       ],
       "posted_at": "2026-11-27T10:35:47",
       "first_seen_at": "2026-11-27T23:08:36.038959",
-      "last_seen_at": "2026-12-17T20:40:46.723546"
+      "last_seen_at": "2026-12-18T20:50:56.750372"
     },
     {
       "id": 1176122,
@@ -2794,7 +3092,7 @@
       ],
       "posted_at": "2026-11-26T21:14:13",
       "first_seen_at": "2026-11-26T22:21:57.521758",
-      "last_seen_at": "2026-12-17T22:24:19.295985"
+      "last_seen_at": "2026-12-18T22:34:47.059031"
     },
     {
       "id": 1175634,
@@ -2856,7 +3154,7 @@
       ],
       "posted_at": "2026-11-26T15:41:18",
       "first_seen_at": "2026-11-26T21:10:43.936738",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1175783,
@@ -2921,7 +3219,7 @@
       ],
       "posted_at": "2026-11-26T09:57:05",
       "first_seen_at": "2026-11-26T21:31:44.759458",
-      "last_seen_at": "2026-12-17T20:49:32.804549"
+      "last_seen_at": "2026-12-18T20:51:40.471546"
     },
     {
       "id": 1173208,
@@ -2973,7 +3271,7 @@
       ],
       "posted_at": "2026-11-25T19:02:04",
       "first_seen_at": "2026-11-25T22:18:44.370645",
-      "last_seen_at": "2026-12-17T22:26:29.100141"
+      "last_seen_at": "2026-12-18T22:36:45.507844"
     },
     {
       "id": 1173376,
@@ -3032,7 +3330,7 @@
       ],
       "posted_at": "2026-11-25T17:03:28",
       "first_seen_at": "2026-11-25T22:52:37.405867",
-      "last_seen_at": "2026-12-17T21:42:54.735706"
+      "last_seen_at": "2026-12-18T21:54:37.641224"
     },
     {
       "id": 1172873,
@@ -3087,7 +3385,7 @@
       ],
       "posted_at": "2026-11-25T14:32:04",
       "first_seen_at": "2026-11-25T21:29:35.111574",
-      "last_seen_at": "2026-12-17T19:22:21.929434"
+      "last_seen_at": "2026-12-18T19:23:02.621909"
     },
     {
       "id": 1173361,
@@ -3149,7 +3447,7 @@
       ],
       "posted_at": "2026-11-25T09:40:12",
       "first_seen_at": "2026-11-25T22:51:08.300361",
-      "last_seen_at": "2026-12-17T22:18:30.470680"
+      "last_seen_at": "2026-12-18T22:26:40.687672"
     },
     {
       "id": 1169418,
@@ -3206,7 +3504,7 @@
       ],
       "posted_at": "2026-11-24T13:34:44",
       "first_seen_at": "2026-11-24T22:03:54.756558",
-      "last_seen_at": "2026-12-17T20:56:26.152744"
+      "last_seen_at": "2026-12-18T21:06:31.147001"
     },
     {
       "id": 1167307,
@@ -3260,7 +3558,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1166055,
@@ -3320,7 +3618,7 @@
       ],
       "posted_at": "2026-11-23T15:24:46",
       "first_seen_at": "2026-11-23T22:01:32.155633",
-      "last_seen_at": "2026-12-17T19:45:39.272474"
+      "last_seen_at": "2026-12-18T19:48:04.178223"
     },
     {
       "id": 1166056,
@@ -3383,7 +3681,7 @@
       ],
       "posted_at": "2026-11-23T15:07:03",
       "first_seen_at": "2026-11-23T22:01:32.155633",
-      "last_seen_at": "2026-12-17T19:45:39.272474"
+      "last_seen_at": "2026-12-18T19:48:04.178223"
     },
     {
       "id": 1166057,
@@ -3446,7 +3744,7 @@
       ],
       "posted_at": "2026-11-23T15:06:16",
       "first_seen_at": "2026-11-23T22:01:32.155633",
-      "last_seen_at": "2026-12-17T19:45:39.272474"
+      "last_seen_at": "2026-12-18T19:48:04.178223"
     },
     {
       "id": 1166435,
@@ -3512,7 +3810,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T23:16:54.248843",
-      "last_seen_at": "2026-12-17T20:01:59.204452"
+      "last_seen_at": "2026-12-18T19:54:25.456819"
     },
     {
       "id": 1166341,
@@ -3567,7 +3865,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T22:55:35.105292",
-      "last_seen_at": "2026-12-17T19:24:30.999675"
+      "last_seen_at": "2026-12-18T19:08:18.851438"
     },
     {
       "id": 1161387,
@@ -3628,417 +3926,7 @@
       ],
       "posted_at": "2026-11-20T14:21:17",
       "first_seen_at": "2026-11-20T22:25:09.937531",
-      "last_seen_at": "2026-12-17T22:24:19.295985"
-    },
-    {
-      "id": 1157197,
-      "title": "DMPK药代动力学研究员",
-      "company": "恒瑞医药",
-      "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hengrui/145997#/job/b7649654-bcdf-47a5-ba52-ef70ad984581",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "药理毒理研究员",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "药学",
-        "药物分析"
-      ],
-      "graduation_requirement": "药代动力学、药理学、药学、药物分析等相关专业博士应届毕业生",
-      "major_requirement": "药代动力学、药理学、药学、药物分析等相关专业博士应届毕业生；学习阶段有药代动力学相关课题，具备扎实的药代理论与科学思辨能力，或上述相关专业有相关经验硕士，学习期间或工作期间独立承担完整 PK 项目、撰写报告，参与非临床研究；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "ADME",
-        "药代动力学理论",
-        "体内外 PK 实验设计逻辑",
-        "WinNonlin",
-        "LC‑MS/MS 定量分析实践",
-        "英文读写能力",
-        "数据解读、偏差溯源能力"
-      ],
-      "posted_at": "2026-11-19T15:24:06",
-      "first_seen_at": "2026-11-19T21:26:11.361864",
-      "last_seen_at": "2026-12-17T19:35:55.981662"
-    },
-    {
-      "id": 1157977,
-      "title": "2027届-分析高级研究员-天津(J25478)",
-      "company": "药明康德",
-      "brand": "药明康德",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=b56a2b22-e29c-4c92-b791-d2a7aeb41975",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "药物分析",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "工学",
-        "药物分析",
-        "药物化学"
-      ],
-      "graduation_requirement": "2027届-分析高级研究员-天津(J25478)",
-      "major_requirement": "药物分析,分析化学,药物化学,天然药物化学，高分子材料学及其他相关专业，有ISO或GMP合规经验者优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "色谱及光谱学知识",
-        "分析仪器",
-        "分析方法开发与验证",
-        "数据后处理",
-        "NMR基本原理",
-        "NMR",
-        "结果解析",
-        "分离纯化的原理和流程",
-        "纯度检测",
-        "液相色谱及液质联用类分析仪器的维修维护",
-        "故障解决",
-        "定期保养",
-        "预防性维护",
-        "高分子材料",
-        "微球制备",
-        "表面接枝",
-        "材料结构—分离机制—方法性能之间的关联"
-      ],
-      "posted_at": "2026-11-19T11:22:29",
-      "first_seen_at": "2026-11-19T22:37:13.758545",
-      "last_seen_at": "2026-12-17T22:24:19.295985"
-    },
-    {
-      "id": 1158618,
-      "title": "生物实验研究员(007171)",
-      "company": "海思科",
-      "brand": "海思科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jxHD3vv3iMVIMeQijF18.webp",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU6663b85a1eb8051cd22556e3/pb/posDetail.html?postId=6afe5c951a94d530979c015d&postType=society",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "生物学研究人员",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "生物技术",
-        "生物工程",
-        "药学"
-      ],
-      "graduation_requirement": "本科应届，生物技术、生物工程、分子生物、药学等相关专业",
-      "major_requirement": "本科应届，生物技术、生物工程、分子生物、药学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "本科应届……无正式工作经验亦可",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "细胞、分子生物基础实验操作",
-        "Excel 数据处理"
-      ],
-      "posted_at": "2026-11-19T10:18:55",
-      "first_seen_at": "2026-11-20T01:24:43.111165",
-      "last_seen_at": "2026-12-12T03:22:39.905621"
-    },
-    {
-      "id": 1158619,
-      "title": "生物筛选研究员（2027年应届生需实习）(007170)",
-      "company": "海思科",
-      "brand": "海思科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jxHD3vv3iMVIMeQijF18.webp",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU6663b85a1eb8051cd22556e3/pb/posDetail.html?postId=6afe5b81500f5e5fede042d2&postType=society",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "药理毒理研究员",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "生物技术"
-      ],
-      "graduation_requirement": "生物筛选研究员（2027年应届生需实习）(007170)\n硕士及以上应届",
-      "major_requirement": "硕士及以上应届，生物化学与分子生物学、细胞生物学、生物技术等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "qPCR",
-        "ELISA",
-        "WB",
-        "细胞或组织样本相关实验",
-        "细胞培养",
-        "分子生物学基础实验技能",
-        "独立设计简单预实验",
-        "分析实验问题的能力",
-        "Excel",
-        "GraphPad Prism",
-        "文献查阅能力"
-      ],
-      "posted_at": "2026-11-19T10:14:21",
-      "first_seen_at": "2026-11-20T01:24:43.111165",
-      "last_seen_at": "2026-12-12T03:22:25.546648"
-    },
-    {
-      "id": 1157914,
-      "title": "AIDD研究员(J16888)",
-      "company": "中国生物制药",
-      "brand": "中国生物制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2teIzq1zb5dw1PWYx91bUirc.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://cttq.zhiye.com/campus/detail?jobAdId=c09d5d72-b43e-457f-ab83-bb4194de3e6f",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "医药研发",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "理学",
-        "生物信息学",
-        "药物化学"
-      ],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "硕士学历，计算化学、计算生物学、结构生物学、药物化学、生物信息学或相关专业，主导或深度参与过至少一个从靶点结构到候选分子优化的完整计算项目；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SBDD",
-        "基于结构的药物设计全流程",
-        "蛋白结构准备与口袋分析",
-        "分子对接",
-        "相互作用指纹分析",
-        "基于结构的虚拟筛选与 hit 优先级排序",
-        "分子动力学模拟（MD）",
-        "自由能微扰（FEP）",
-        "MM/GBSA/PBSA",
-        "药效团建模",
-        "骨架跃迁与片段生长",
-        "AI 分子生成/优化工具",
-        "基于物理的计算方法",
-        "蛋白结构预测",
-        "分子生成",
-        "Schrödinger（Maestro/Glide/Desmond）",
-        "MOE",
-        "Discovery Studio",
-        "Rosetta",
-        "AutoDock/Vina",
-        "GROMACS",
-        "AMBER/OpenMM",
-        "Python",
-        "数据处理",
-        "脚本编写",
-        "计算流程自动化",
-        "Linux 环境",
-        "HPC/GPU 集群作业提交"
-      ],
-      "posted_at": "2026-11-19T09:34:56",
-      "first_seen_at": "2026-11-19T22:21:56.102289",
-      "last_seen_at": "2026-12-17T20:26:53.840389"
-    },
-    {
-      "id": 1157915,
-      "title": "AIDD科学家(J16887)",
-      "company": "中国生物制药",
-      "brand": "中国生物制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2teIzq1zb5dw1PWYx91bUirc.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://cttq.zhiye.com/campus/detail?jobAdId=f2202d34-f0a2-4143-8692-493a9a227905",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "医药研发",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "化学",
-        "生物信息学",
-        "药物化学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "博士学历，计算化学、计算生物学、结构生物学、药物化学、生物信息学或相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SBDD 实操能力",
-        "基于结构的药物设计全流程",
-        "蛋白结构准备与口袋分析",
-        "分子对接",
-        "相互作用指纹分析",
-        "基于结构的虚拟筛选与 hit 优先级排序",
-        "Schrödinger（Maestro/Glide/Desmond）",
-        "MOE",
-        "Discovery Studio",
-        "Rosetta",
-        "AutoDock/Vina",
-        "GROMACS",
-        "AMBER/OpenMM",
-        "Python",
-        "数据处理",
-        "脚本编写",
-        "计算流程自动化",
-        "Linux 环境",
-        "HPC/GPU 集群作业提交"
-      ],
-      "posted_at": "2026-11-19T09:30:36",
-      "first_seen_at": "2026-11-19T22:21:56.102289",
-      "last_seen_at": "2026-12-17T20:26:53.840389"
+      "last_seen_at": "2026-12-18T22:34:47.059031"
     }
   ]
 }
